@@ -31,6 +31,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('pikselnye-valkirii', 'game', {
+        'ru': ('Пиксельные валькирии', 'Раннер с толпой и слияние: веди пиксельных валькирий через ворота с числами, расстреливай орды монстров и побеждай боссов. Между забегами сливай воительниц на острове-цитадели. 60 этапов, 8 героинь.'),
+        'en': ('Pixel Valkyries', 'A crowd runner with merging: lead pixel valkyries through number gates, shoot down monster hordes and beat the bosses. Between runs, merge warriors on your citadel island. 60 stages, 8 heroines.')},
+     'https://www.rustore.ru/catalog/app/com.pixelvalkyries.game', '#e0a526'),
     ('kurer-rush', 'game', {
         'ru': ('Курьер Раш: Доставка на районе', 'Раннер по пиксельному району 90-х: беги с курьером Дашей, перепрыгивай машины из арок и доставляй заказы горячими. Бесконечный бег, 300 маршрутов в 10 районах, самокат, мопед и ракетный велосипед.'),
         'en': ('Courier Rush: Delivery Runner', 'A runner through a pixel 90s neighbourhood: run with Dasha the courier, jump the cars out of the arches and deliver orders hot. An endless run, 300 routes in 10 districts, a scooter, a moped and a rocket bike.')},

@@ -31,6 +31,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('piksel-utki', 'game', {
+        'ru': ('Пиксель Утки: Головоломка', 'Резиновые уточки плывут по кругу ванны и брызгают краской в пиксельную картинку: выбирай, кого выпустить первым. 200 картинок в десяти комнатах, галерея панно, уточки в костюмах, без таймеров и без интернета.'),
+        'en': ('Pixel Ducks: Shooter Puzzle', 'Rubber ducks float around the bathtub and squirt paint at a pixel picture: pick who goes first. 200 pictures in ten rooms, a gallery of murals, ducks in costumes, no timers, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.pixelducks.game', '#3ec7e8'),
     ('kotiki-madzhong', 'game', {
         'ru': ('Маджонг Котики: Три в ряд', 'Уютный маджонг с котиками: собирай три одинаковые плитки на лежанке, и коты сладко засыпают, а раскладка в форме кота тает на глазах. 48 котов, 200 уровней, без таймеров и без интернета.'),
         'en': ('Kitty Tiles: Triple Match', 'A cosy cat mahjong: match three tiles on the cat bed and the cats curl up to sleep while the cat-shaped layout melts away. 48 cats, 200 levels, no timers, plays offline.')},

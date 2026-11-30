@@ -41,3 +41,4 @@
 | 🕯️ | [Cult: Global Domination](https://wobqqq.github.io/kult/en/) |
 | 🛵 | [Courier Rush: Delivery Runner](https://wobqqq.github.io/kurer-rush/en/) |
 | ⚔️ | [Pixel Valkyries](https://wobqqq.github.io/pikselnye-valkirii/en/) |
+| 🔷 | [Block Puzzle: Blue Tiles](https://wobqqq.github.io/izraztsy/en/) |

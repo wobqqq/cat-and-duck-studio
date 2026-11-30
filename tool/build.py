@@ -31,6 +31,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('izraztsy', 'game', {
+        'ru': ('Изразцы: Блок Головоломка', 'Блок головоломка 9х9 с фарфоровыми изразцами: ставь фигуры, собирай строки, столбцы и квадраты 3х3 и восстанавливай печи старинного дворца. 200 уровней с целями, Классика и узор дня.'),
+        'en': ('Block Puzzle: Blue Tiles', 'A 9x9 block puzzle with porcelain tiles: fit the pieces, clear rows, columns and 3x3 squares and restore the stoves of an old palace. 200 levels with goals, Classic mode and a daily pattern.')},
+     'https://www.rustore.ru/catalog/app/com.bluetileblocks.game', '#1e4ba8'),
     ('pikselnye-valkirii', 'game', {
         'ru': ('Пиксельные валькирии', 'Раннер с толпой и слияние: веди пиксельных валькирий через ворота с числами, расстреливай орды монстров и побеждай боссов. Между забегами сливай воительниц на острове-цитадели. 60 этапов, 8 героинь.'),
         'en': ('Pixel Valkyries', 'A crowd runner with merging: lead pixel valkyries through number gates, shoot down monster hordes and beat the bosses. Between runs, merge warriors on your citadel island. 60 stages, 8 heroines.')},

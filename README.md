@@ -42,3 +42,4 @@
 | 🛵 | [Courier Rush: Delivery Runner](https://wobqqq.github.io/kurer-rush/en/) |
 | ⚔️ | [Pixel Valkyries](https://wobqqq.github.io/pikselnye-valkirii/en/) |
 | 🔷 | [Block Puzzle: Blue Tiles](https://wobqqq.github.io/izraztsy/en/) |
+| 🐱 | [Kitty Tiles: Triple Match](https://wobqqq.github.io/kotiki-madzhong/en/) |

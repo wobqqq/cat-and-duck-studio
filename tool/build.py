@@ -31,6 +31,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('kotiki-madzhong', 'game', {
+        'ru': ('Маджонг Котики: Три в ряд', 'Уютный маджонг с котиками: собирай три одинаковые плитки на лежанке, и коты сладко засыпают, а раскладка в форме кота тает на глазах. 48 котов, 200 уровней, без таймеров и без интернета.'),
+        'en': ('Kitty Tiles: Triple Match', 'A cosy cat mahjong: match three tiles on the cat bed and the cats curl up to sleep while the cat-shaped layout melts away. 48 cats, 200 levels, no timers, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.kittytiles.game', '#f28c38'),
     ('izraztsy', 'game', {
         'ru': ('Изразцы: Блок Головоломка', 'Блок головоломка 9х9 с фарфоровыми изразцами: ставь фигуры, собирай строки, столбцы и квадраты 3х3 и восстанавливай печи старинного дворца. 200 уровней с целями, Классика и узор дня.'),
         'en': ('Block Puzzle: Blue Tiles', 'A 9x9 block puzzle with porcelain tiles: fit the pieces, clear rows, columns and 3x3 squares and restore the stoves of an old palace. 200 levels with goals, Classic mode and a daily pattern.')},

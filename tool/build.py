@@ -184,6 +184,7 @@ GAMES = [
 # The real AppGallery pages of the games published there (each game's APPGALLERY_URL in tool/game.env);
 # the rest fall back to the package link until they are published.
 APPGALLERY = {
+    'kotopulta': 'https://appgallery.huawei.com/app/C120007403',
     'zakatki': 'https://appgallery.huawei.com/app/C119428039',
     'skanvordy': 'https://appgallery.huawei.com/app/C119427985',
     'dveri-zakryvayutsya': 'https://appgallery.huawei.com/app/C119428067',

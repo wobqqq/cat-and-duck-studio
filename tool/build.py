@@ -185,6 +185,7 @@ GAMES = [
 # the rest fall back to the package link until they are published.
 APPGALLERY = {
     'kotopulta': 'https://appgallery.huawei.com/app/C120007403',
+    'piksel-utki': 'https://appgallery.huawei.com/app/C120071493',
     'zakatki': 'https://appgallery.huawei.com/app/C119428039',
     'skanvordy': 'https://appgallery.huawei.com/app/C119427985',
     'dveri-zakryvayutsya': 'https://appgallery.huawei.com/app/C119428067',

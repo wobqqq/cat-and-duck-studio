@@ -44,3 +44,4 @@
 | 🔷 | [Block Puzzle: Blue Tiles](https://wobqqq.github.io/izraztsy/en/) |
 | 🐱 | [Kitty Tiles: Triple Match](https://wobqqq.github.io/kotiki-madzhong/en/) |
 | 🦆 | [Pixel Ducks: Shooter Puzzle](https://wobqqq.github.io/piksel-utki/en/) |
+| 🔩 | [Screw Puzzle: Clockmaker](https://wobqqq.github.io/otkruti-bolt/en/) |

@@ -31,6 +31,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('otkruti-bolt', 'game', {
+        'ru': ('Открути Болт: Часовщик', 'Головоломка с болтами в мастерской часовщика: откручивай винты, и эмалевые пластины качаются, повисают и со звоном падают в ящик. 200 уровней, 20 старинных часов оживают на витрине, без таймеров и без интернета.'),
+        'en': ('Screw Puzzle: Clockmaker', 'A screw puzzle in a clockmaker\'s workshop: unscrew the bolts and enamel plates swing, hang and drop into the box with a ring. 200 levels, 20 antique clocks come to life on your shelf, no timers, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.screwclockmaker.game', '#127C7A'),
     ('piksel-utki', 'game', {
         'ru': ('Пиксель Утки: Головоломка', 'Резиновые уточки плывут по кругу ванны и брызгают краской в пиксельную картинку: выбирай, кого выпустить первым. 200 картинок в десяти комнатах, галерея панно, уточки в костюмах, без таймеров и без интернета.'),
         'en': ('Pixel Ducks: Shooter Puzzle', 'Rubber ducks float around the bathtub and squirt paint at a pixel picture: pick who goes first. 200 pictures in ten rooms, a gallery of murals, ducks in costumes, no timers, plays offline.')},

@@ -31,6 +31,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('yashcherki-domoy', 'game', {
+        'ru': ('Ящерки Домой: Лабиринт', 'Логическая головоломка-лабиринт: тяни ящерку за нос или за хвост, и она ползёт за пальцем по древнему храму в норку своего цвета. 200 уровней в 10 залах, бесконечные тропы, поляна с 40 породами ящерок, без таймера и без интернета.'),
+        'en': ('Lizard Home: Maze Escape', 'A maze escape puzzle: pull a lizard by its nose or tail and it crawls after your finger through an ancient temple to the burrow of its colour. 200 levels in 10 halls, endless trails, a glade of 40 lizard breeds, no timer, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.lizardhome.game', '#3a9a4c'),
     ('otkruti-bolt', 'game', {
         'ru': ('Открути Болт: Часовщик', 'Головоломка с болтами в мастерской часовщика: откручивай винты, и эмалевые пластины качаются, повисают и со звоном падают в ящик. 200 уровней, 20 старинных часов оживают на витрине, без таймеров и без интернета.'),
         'en': ('Screw Puzzle: Clockmaker', 'A screw puzzle in a clockmaker\'s workshop: unscrew the bolts and enamel plates swing, hang and drop into the box with a ring. 200 levels, 20 antique clocks come to life on your shelf, no timers, plays offline.')},

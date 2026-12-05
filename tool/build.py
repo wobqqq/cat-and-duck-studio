@@ -31,6 +31,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('sudoku-sova', 'game', {
+        'ru': ('Судоку: Мудрая Сова', 'Классическое судоку с крупными цифрами в ночной библиотеке совы: подсказка показывает, где смотреть, и объясняет приём. Шесть уровней от новичка до мудреца, башня из 200 головоломок с уроками, задача луны каждый день, без интернета.'),
+        'en': ('Sudoku: Wise Owl', 'Classic sudoku with big numbers in a wise owl\'s night library: the hint shows where to look and explains the technique. Six levels from beginner to sage, a tower of 200 puzzles with lessons, a moon puzzle every day, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.sudokuwiseowl.game', '#3A2E5C'),
     ('kotiki-na-plede', 'game', {
         'ru': ('Котики на Пледе: Логика', 'Уютная логическая головоломка: уложи спящих котиков на лоскутный плед, по одному в каждый ряд, столбец и лоскут, чтобы они не касались друг друга. 200 пледов, 40 котиков, бабушкины подсказки, без интернета.'),
         'en': ('Cats on a Quilt: Logic', 'A cosy logic puzzle: lay sleeping cats on a patchwork quilt, one per row, column and patch, never touching. 200 quilts, 40 cats, Granny explains every hint, plays offline.')},

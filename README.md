@@ -45,3 +45,4 @@
 | 🐱 | [Kitty Tiles: Triple Match](https://wobqqq.github.io/kotiki-madzhong/en/) |
 | 🦆 | [Pixel Ducks: Shooter Puzzle](https://wobqqq.github.io/piksel-utki/en/) |
 | 🔩 | [Screw Puzzle: Clockmaker](https://wobqqq.github.io/otkruti-bolt/en/) |
+| 🦎 | [Lizard Home: Maze Escape](https://wobqqq.github.io/yashcherki-domoy/en/) |

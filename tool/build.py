@@ -31,6 +31,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('neonovye-strelki', 'game', {
+        'ru': ('Неоновые Стрелки: Лабиринт', 'Тапни неоновую трубку, и она уедет по своей стрелке, если путь свободен. Найди правильный порядок, очисти лабиринт и зажги силуэт неоновой вывеской: 200 уровней в 10 районах ночного города, вывеска дня, без таймера и без интернета.'),
+        'en': ('Neon Arrows: Escape Maze', 'Tap a neon tube and it slides out along its arrow if the way is clear. Find the right order, clear the maze and light the shape up as a neon sign: 200 levels in 10 night-city districts, a daily sign, no timer, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.neonarrows.game', '#FF3EA5'),
     ('slova-iz-bukv', 'game', {
         'ru': ('Слова из Букв: Кроссворд', 'Проведи пальцем по буквам на венке из листьев, и слово встанет в мини-кроссворд. Путешествие по природе России от берёзовой рощи до Байкала и Камчатки, 200 уровней, Слово дня, акварельный Полевой дневник, без таймера и без интернета.'),
         'en': ('Words from Letters: Nature', 'Swipe the letters on a wreath of leaves and the word drops into a mini crossword. A journey through wild nature from a birch grove to Lake Baikal and Kamchatka, 200 levels, a daily puzzle, a watercolour field journal, no timer, plays offline.')},

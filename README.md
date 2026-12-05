@@ -49,3 +49,4 @@
 | 🧶 | [Cats on a Quilt: Logic](https://wobqqq.github.io/kotiki-na-plede/en/) |
 | 🦉 | [Sudoku: Wise Owl](https://wobqqq.github.io/sudoku-sova/en/) |
 | 🌿 | [Words from Letters: Nature](https://wobqqq.github.io/slova-iz-bukv/en/) |
+| 🏮 | [Neon Arrows: Escape Maze](https://wobqqq.github.io/neonovye-strelki/en/) |

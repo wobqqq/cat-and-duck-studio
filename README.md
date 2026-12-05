@@ -46,3 +46,4 @@
 | 🦆 | [Pixel Ducks: Shooter Puzzle](https://wobqqq.github.io/piksel-utki/en/) |
 | 🔩 | [Screw Puzzle: Clockmaker](https://wobqqq.github.io/otkruti-bolt/en/) |
 | 🦎 | [Lizard Home: Maze Escape](https://wobqqq.github.io/yashcherki-domoy/en/) |
+| 🧶 | [Cats on a Quilt: Logic](https://wobqqq.github.io/kotiki-na-plede/en/) |

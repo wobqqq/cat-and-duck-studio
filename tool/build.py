@@ -31,6 +31,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('slova-iz-bukv', 'game', {
+        'ru': ('Слова из Букв: Кроссворд', 'Проведи пальцем по буквам на венке из листьев, и слово встанет в мини-кроссворд. Путешествие по природе России от берёзовой рощи до Байкала и Камчатки, 200 уровней, Слово дня, акварельный Полевой дневник, без таймера и без интернета.'),
+        'en': ('Words from Letters: Nature', 'Swipe the letters on a wreath of leaves and the word drops into a mini crossword. A journey through wild nature from a birch grove to Lake Baikal and Kamchatka, 200 levels, a daily puzzle, a watercolour field journal, no timer, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.wordsfromletters.game', '#3A7CA5'),
     ('sudoku-sova', 'game', {
         'ru': ('Судоку: Мудрая Сова', 'Классическое судоку с крупными цифрами в ночной библиотеке совы: подсказка показывает, где смотреть, и объясняет приём. Шесть уровней от новичка до мудреца, башня из 200 головоломок с уроками, задача луны каждый день, без интернета.'),
         'en': ('Sudoku: Wise Owl', 'Classic sudoku with big numbers in a wise owl\'s night library: the hint shows where to look and explains the technique. Six levels from beginner to sage, a tower of 200 puzzles with lessons, a moon puzzle every day, plays offline.')},

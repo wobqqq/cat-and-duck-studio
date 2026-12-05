@@ -48,3 +48,4 @@
 | 🦎 | [Lizard Home: Maze Escape](https://wobqqq.github.io/yashcherki-domoy/en/) |
 | 🧶 | [Cats on a Quilt: Logic](https://wobqqq.github.io/kotiki-na-plede/en/) |
 | 🦉 | [Sudoku: Wise Owl](https://wobqqq.github.io/sudoku-sova/en/) |
+| 🌿 | [Words from Letters: Nature](https://wobqqq.github.io/slova-iz-bukv/en/) |

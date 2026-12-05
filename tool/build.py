@@ -31,6 +31,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('kotiki-na-plede', 'game', {
+        'ru': ('Котики на Пледе: Логика', 'Уютная логическая головоломка: уложи спящих котиков на лоскутный плед, по одному в каждый ряд, столбец и лоскут, чтобы они не касались друг друга. 200 пледов, 40 котиков, бабушкины подсказки, без интернета.'),
+        'en': ('Cats on a Quilt: Logic', 'A cosy logic puzzle: lay sleeping cats on a patchwork quilt, one per row, column and patch, never touching. 200 quilts, 40 cats, Granny explains every hint, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.catsquilt.game', '#d9734e'),
     ('yashcherki-domoy', 'game', {
         'ru': ('Ящерки Домой: Лабиринт', 'Логическая головоломка-лабиринт: тяни ящерку за нос или за хвост, и она ползёт за пальцем по древнему храму в норку своего цвета. 200 уровней в 10 залах, бесконечные тропы, поляна с 40 породами ящерок, без таймера и без интернета.'),
         'en': ('Lizard Home: Maze Escape', 'A maze escape puzzle: pull a lizard by its nose or tail and it crawls after your finger through an ancient temple to the burrow of its colour. 200 levels in 10 halls, endless trails, a glade of 40 lizard breeds, no timer, plays offline.')},

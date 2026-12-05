@@ -47,3 +47,4 @@
 | 🔩 | [Screw Puzzle: Clockmaker](https://wobqqq.github.io/otkruti-bolt/en/) |
 | 🦎 | [Lizard Home: Maze Escape](https://wobqqq.github.io/yashcherki-domoy/en/) |
 | 🧶 | [Cats on a Quilt: Logic](https://wobqqq.github.io/kotiki-na-plede/en/) |
+| 🦉 | [Sudoku: Wise Owl](https://wobqqq.github.io/sudoku-sova/en/) |

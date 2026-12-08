@@ -243,6 +243,8 @@ APPGALLERY = {
     'klass-13': 'https://appgallery.huawei.com/app/C119828585',
     'okopnyy-front': 'https://appgallery.huawei.com/app/C119927777',
     'skanvordy-18': 'https://appgallery.huawei.com/app/C119606009',
+    'kotiki-madzhong': 'https://appgallery.huawei.com/app/C120068283',
+    'izraztsy': 'https://appgallery.huawei.com/app/C120067905',
 }
 
 T = {

@@ -245,6 +245,8 @@ APPGALLERY = {
     'skanvordy-18': 'https://appgallery.huawei.com/app/C119606009',
     'kotiki-madzhong': 'https://appgallery.huawei.com/app/C120068283',
     'izraztsy': 'https://appgallery.huawei.com/app/C120067905',
+    'kotiki-na-plede': 'https://appgallery.huawei.com/app/C120187551',
+    'neonovye-strelki': 'https://appgallery.huawei.com/app/C120188367',
 }
 
 T = {

@@ -78,6 +78,15 @@ header.top { display: flex; align-items: center; justify-content: space-between;
 .btn { display: flex; align-items: center; justify-content: center; text-align: center; padding: 9px 12px; border-radius: 14px; background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 14px; line-height: 1.25; text-decoration: none; }
 .btn:hover { filter: brightness(1.08); }
 .card .stores { display: flex; flex-direction: column; gap: 8px; }
+.btn.soon { position: relative; overflow: hidden; cursor: default; background: var(--chip); color: var(--ink);
+  outline: 2px dashed color-mix(in srgb, var(--c, var(--accent)) 60%, transparent); outline-offset: -5px; }
+.btn.soon:hover { filter: none; }
+.btn.soon .spark { display: inline-block; margin-right: .35em; animation: spark 2.4s ease-in-out infinite; }
+.btn.soon::after { content: ""; position: absolute; inset: 0; pointer-events: none; transform: translateX(-110%);
+  background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, .55) 50%, transparent 65%); animation: shine 3.8s ease-in-out infinite; }
+@keyframes shine { 55%, 100% { transform: translateX(110%); } }
+@keyframes spark { 50% { transform: scale(1.25) rotate(12deg); } }
+@media (prefers-reduced-motion: reduce) { .btn.soon::after { display: none; } .btn.soon .spark { animation: none; } }
 .btn.ghost { background: var(--chip); color: var(--ink); }
 .card .legal { font-size: 13px; color: var(--soft); }
 .pager { display: flex; justify-content: center; align-items: center; gap: 6px; flex-wrap: wrap; margin: 28px 0 0; }
@@ -214,62 +223,62 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#2FA7A0">
   <a class="head" href="https://wobqqq.github.io/pary-chisel/en/"><img src="https://wobqqq.github.io/pary-chisel/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Number Match: Sea Pebbles</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>The classic number pairs game on a warm seashore: clear pairs of equal numbers or numbers that make 10, call the tide when pairs run out. 300 levels in 15 bays, a box of beach stones, a Bay of the day, plays offline.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.numbermatchpebbles.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/detail?id=com.numbermatchpebbles.game">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/pary-chisel/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><span class="btn soon" title="Coming soon to AppGallery"><span class="spark" aria-hidden="true">✨</span>Coming soon to AppGallery</span></span><a class="legal" href="https://wobqqq.github.io/pary-chisel/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#2E6FB5">
   <a class="head" href="https://wobqqq.github.io/pasyans-piramida/en/"><img src="https://wobqqq.github.io/pasyans-piramida/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Pyramid Solitaire: World Trip</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Classic pyramid solitaire: remove pairs of cards that add up to 13, kings go alone. Timothy the raccoon flies a balloon through 15 countries, 600 deals shaped like local landmarks, big cards, a daily flight, no timer, plays offline.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.pyramidworldtrip.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/detail?id=com.pyramidworldtrip.game">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/pasyans-piramida/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><span class="btn soon" title="Coming soon to AppGallery"><span class="spark" aria-hidden="true">✨</span>Coming soon to AppGallery</span></span><a class="legal" href="https://wobqqq.github.io/pasyans-piramida/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#FF3EA5">
   <a class="head" href="https://wobqqq.github.io/neonovye-strelki/en/"><img src="https://wobqqq.github.io/neonovye-strelki/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Neon Arrows: Escape Maze</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Tap a neon tube and it slides out along its arrow if the way is clear. Find the right order, clear the maze and light the shape up as a neon sign: 200 levels in 10 night-city districts, a daily sign, no timer, plays offline.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.neonarrows.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120188367">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/neonovye-strelki/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120188367">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/neonovye-strelki/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#3A7CA5">
   <a class="head" href="https://wobqqq.github.io/slova-iz-bukv/en/"><img src="https://wobqqq.github.io/slova-iz-bukv/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Words from Letters: Nature</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Swipe the letters on a wreath of leaves and the word drops into a mini crossword. A journey through wild nature from a birch grove to Lake Baikal and Kamchatka, 200 levels, a daily puzzle, a watercolour field journal, no timer, plays offline.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.wordsfromletters.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120201339">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/slova-iz-bukv/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120201339">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/slova-iz-bukv/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#3A2E5C">
   <a class="head" href="https://wobqqq.github.io/sudoku-sova/en/"><img src="https://wobqqq.github.io/sudoku-sova/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Sudoku: Wise Owl</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Classic sudoku with big numbers in a wise owl's night library: the hint shows where to look and explains the technique. Six levels from beginner to sage, a tower of 200 puzzles with lessons, a moon puzzle every day, plays offline.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.sudokuwiseowl.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120201151">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/sudoku-sova/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120201151">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/sudoku-sova/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#d9734e">
   <a class="head" href="https://wobqqq.github.io/kotiki-na-plede/en/"><img src="https://wobqqq.github.io/kotiki-na-plede/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Cats on a Quilt: Logic</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A cosy logic puzzle: lay sleeping cats on a patchwork quilt, one per row, column and patch, never touching. 200 quilts, 40 cats, Granny explains every hint, plays offline.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.catsquilt.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120187551">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kotiki-na-plede/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120187551">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kotiki-na-plede/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#3a9a4c">
   <a class="head" href="https://wobqqq.github.io/yashcherki-domoy/en/"><img src="https://wobqqq.github.io/yashcherki-domoy/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Lizard Home: Maze Escape</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A maze escape puzzle: pull a lizard by its nose or tail and it crawls after your finger through an ancient temple to the burrow of its colour. 200 levels in 10 halls, endless trails, a glade of 40 lizard breeds, no timer, plays offline.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.lizardhome.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/detail?id=com.lizardhome.game">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/yashcherki-domoy/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><span class="btn soon" title="Coming soon to AppGallery"><span class="spark" aria-hidden="true">✨</span>Coming soon to AppGallery</span></span><a class="legal" href="https://wobqqq.github.io/yashcherki-domoy/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#127C7A">
   <a class="head" href="https://wobqqq.github.io/otkruti-bolt/en/"><img src="https://wobqqq.github.io/otkruti-bolt/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Screw Puzzle: Clockmaker</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A screw puzzle in a clockmaker's workshop: unscrew the bolts and enamel plates swing, hang and drop into the box with a ring. 200 levels, 20 antique clocks come to life on your shelf, no timers, plays offline.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.screwclockmaker.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120150531">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/otkruti-bolt/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120150531">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/otkruti-bolt/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#3ec7e8">
   <a class="head" href="https://wobqqq.github.io/piksel-utki/en/"><img src="https://wobqqq.github.io/piksel-utki/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Pixel Ducks: Shooter Puzzle</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Rubber ducks float around the bathtub and squirt paint at a pixel picture: pick who goes first. 200 pictures in ten rooms, a gallery of murals, ducks in costumes, no timers, plays offline.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.pixelducks.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120071493">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/piksel-utki/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120071493">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/piksel-utki/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#f28c38">
   <a class="head" href="https://wobqqq.github.io/kotiki-madzhong/en/"><img src="https://wobqqq.github.io/kotiki-madzhong/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Kitty Tiles: Triple Match</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A cosy cat mahjong: match three tiles on the cat bed and the cats curl up to sleep while the cat-shaped layout melts away. 48 cats, 200 levels, no timers, plays offline.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.kittytiles.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120068283">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kotiki-madzhong/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120068283">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kotiki-madzhong/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#1e4ba8">
   <a class="head" href="https://wobqqq.github.io/izraztsy/en/"><img src="https://wobqqq.github.io/izraztsy/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Block Puzzle: Blue Tiles</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A 9x9 block puzzle with porcelain tiles: fit the pieces, clear rows, columns and 3x3 squares and restore the stoves of an old palace. 200 levels with goals, Classic mode and a daily pattern.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.bluetileblocks.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120067905">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/izraztsy/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120067905">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/izraztsy/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#e0a526">
   <a class="head" href="https://wobqqq.github.io/pikselnye-valkirii/en/"><img src="https://wobqqq.github.io/pikselnye-valkirii/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Pixel Valkyries</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A crowd runner with merging: lead pixel valkyries through number gates, shoot down monster hordes and beat the bosses. Between runs, merge warriors on your citadel island. 60 stages, 8 heroines.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.pixelvalkyries.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120051401">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/pikselnye-valkirii/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120051401">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/pikselnye-valkirii/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#f2672e">
   <a class="head" href="https://wobqqq.github.io/kurer-rush/en/"><img src="https://wobqqq.github.io/kurer-rush/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Courier Rush: Delivery Runner</h3><div class="badges"><span class="badge">Android</span></div></div></a>
@@ -279,22 +288,22 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#8b5cff">
   <a class="head" href="https://wobqqq.github.io/kult/en/"><img src="https://wobqqq.github.io/kult/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Cult: Global Domination</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A strategy simulator and clicker: a silly hidden order spreads over the night Earth. Recruit adepts, buy dogmas, send agents and keep the Bureau's Alarm under 100 %. 300 scenarios.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.cultdomination.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120052145">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kult/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120052145">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kult/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#e08a3c">
   <a class="head" href="https://wobqqq.github.io/kotopulta/en/"><img src="https://wobqqq.github.io/kotopulta/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Catapult Cats</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Launch fluffy cats from a catapult at grumpy bosses until their anger melts into hearts. Honest physics, 10 breeds with their own skills, 200 levels in 16 places and bosses.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.catapultcats.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120007403">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kotopulta/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120007403">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kotopulta/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#2a8fd6">
   <a class="head" href="https://wobqqq.github.io/kosmo-shchupaltsa/en/"><img src="https://wobqqq.github.io/kosmo-shchupaltsa/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Cosmo Tentacles</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A space physics arcade: shoot coloured tentacles, swing between asteroids, smash Swarm stations and rip out reactor generators. 10 sectors with bosses and an endless flight.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.cosmotentacles.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119935443">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kosmo-shchupaltsa/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119935443">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kosmo-shchupaltsa/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#8c2a1c">
   <a class="head" href="https://wobqqq.github.io/epokha-znamen/en/"><img src="https://wobqqq.github.io/epokha-znamen/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Epoch of Banners</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A turn-based strategy of 1812: lead the Russian army from the Niemen to Paris. Column, line and square, canister and the bayonet, 52 historic battles.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.epochofbanners.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119871607">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/epokha-znamen/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119871607">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/epokha-znamen/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#b22222">
   <a class="head" href="https://wobqqq.github.io/stalnoy-front/en/"><img src="https://wobqqq.github.io/stalnoy-front/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Steel Front</h3><div class="badges"><span class="badge">Android</span></div></div></a>
@@ -304,7 +313,7 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#c98a2e">
   <a class="head" href="https://wobqqq.github.io/okopnyy-front/en/"><img src="https://wobqqq.github.io/okopnyy-front/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Trench Front</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A turn-based WW1 strategy game: break the trench lines for Russia, France or Britain with creeping barrages, wire, gas, the first tanks and cavalry on hexes.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.trenchfront.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119927777">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/okopnyy-front/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119927777">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/okopnyy-front/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#e2b45a">
   <a class="head" href="https://wobqqq.github.io/klass-13/en/"><img src="https://wobqqq.github.io/klass-13/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Classroom 13</h3><div class="badges"><span class="badge">Android</span></div></div></a>
@@ -314,22 +323,22 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#7a1f2b">
   <a class="head" href="https://wobqqq.github.io/peremotka-90/en/"><img src="https://wobqqq.github.io/peremotka-90/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>90s Rewind</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A cozy 90s ASMR puzzle: untangle the chewed tape, wind it back with a pencil and press Play. 300 cassettes and original 90s-style music.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.rewind90s.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119829613">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/peremotka-90/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119829613">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/peremotka-90/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#5b4bb8">
   <a class="head" href="https://wobqqq.github.io/kot-na-klave/en/"><img src="https://wobqqq.github.io/kot-na-klave/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Cat on Keyboard</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A cosy puzzle: a fluffy cat fell asleep on your keyboard. Fold its paws and carry it to a cushion without waking it. 300 levels, 40 coats and dozens of keyboards.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.catonkeyboard.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119830293">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kot-na-klave/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119830293">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kot-na-klave/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#2fa37f">
   <a class="head" href="https://wobqqq.github.io/lift-v-panelke/en/"><img src="https://wobqqq.github.io/lift-v-panelke/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Panel House Lift</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A lift operator puzzle in a Soviet panel block: take the neighbours to their floors, watch the weight needle and never overload the old lift. 300 levels, up to 16 floors and four entrances, Granny Zina with her seedlings and plenty of breakdowns.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.panelhouselift.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119830785">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/lift-v-panelke/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119830785">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/lift-v-panelke/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#c0603a">
   <a class="head" href="https://wobqqq.github.io/po-pogode/en/"><img src="https://wobqqq.github.io/po-pogode/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Weather Dress Up</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A dress-up puzzle: look out of the window and dress the hero for the weather so they stay warm, dry and not too hot. 200 levels, 20 cities from −40 to +38, 76 items in 15 layers and 9 neighbours.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.weatherdressup.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119830089">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/po-pogode/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119830089">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/po-pogode/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#38c6f4">
   <a class="head" href="https://wobqqq.github.io/zatyazhnoy-pryzhok/en/"><img src="https://wobqqq.github.io/zatyazhnoy-pryzhok/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Skydive Hero</h3><div class="badges"><span class="badge">Android</span></div></div></a>
@@ -339,7 +348,7 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#4e7a34">
   <a class="head" href="https://wobqqq.github.io/tihaya-ohota/en/"><img src="https://wobqqq.github.io/tihaya-ohota/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Mushroom Picker</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A cosy mushroom puzzle: pick real mushrooms of Russian and Belarusian forests into the basket and leave the poisonous look-alikes alone. 300 glades, 150 species and a mushroom guide.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.tihayaohota.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119721615">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/tihaya-ohota/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119721615">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/tihaya-ohota/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#d3263a">
   <a class="head" href="https://wobqqq.github.io/dveri-zakryvayutsya/en/"><img src="https://wobqqq.github.io/dveri-zakryvayutsya/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Mind the Doors!</h3><div class="badges"><span class="badge">Android</span></div></div></a>
@@ -349,22 +358,22 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#5e6b3a">
   <a class="head" href="https://wobqqq.github.io/garazh-deda/en/"><img src="https://wobqqq.github.io/garazh-deda/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Grandpa’s Garage</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A cosy puzzle: sort grandpa's junk onto his shelves so everything fits: jars in a row, wrenches big to small, heavy things low. 300 levels in six places and 150 things.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.grandpasgarage.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119835181">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/garazh-deda/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119835181">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/garazh-deda/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#d4553a">
   <a class="head" href="https://wobqqq.github.io/skanvordy-kukhnya/en/"><img src="https://wobqqq.github.io/skanvordy-kukhnya/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Food Scanwords</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Cosy scanwords only about food: dishes, groceries, spices and drinks in Chef Timofey's warm wooden kitchen. 300 scanwords, word searches and a recipe book.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.foodscanwords.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119835571">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-kukhnya/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119835571">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-kukhnya/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#ffc21a">
   <a class="head" href="https://wobqqq.github.io/skanvordy-avto/en/"><img src="https://wobqqq.github.io/skanvordy-avto/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Car Scanwords</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Scanwords and word searches for drivers: car parts, makes, road rules and the road. Every puzzle adds a part to a Virtual Garage of 50 cars.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.carscanwords.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119835957">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-avto/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119835957">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-avto/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#c8743a">
   <a class="head" href="https://wobqqq.github.io/banny-den/en/"><img src="https://wobqqq.github.io/banny-den/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Bathhouse Master</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A cosy Russian bathhouse game: splash water on red-hot stones, steer the steam onto your guests, whisk them with a birch broom, dunk them in the icy pool and pour them tea. 300 shifts up to the Tsar's bathhouse.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.bathhousemaster.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119831133">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/banny-den/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119831133">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/banny-den/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#ffd25a">
   <a class="head" href="https://wobqqq.github.io/bag-of-bags/en/"><img src="https://wobqqq.github.io/bag-of-bags/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Bag of Bags</h3><div class="badges"><span class="badge">Android</span></div></div></a>
@@ -409,12 +418,12 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#d42a1f">
   <a class="head" href="https://wobqqq.github.io/skanvordy-sssr/en/"><img src="https://wobqqq.github.io/skanvordy-sssr/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Scanwords from the USSR</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Scanwords and word searches about everyday Soviet life: films, cartoons, the grocery, space.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.sovietscanwords.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119605979">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-sssr/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119605979">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-sssr/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#8e1f4f">
   <a class="head" href="https://wobqqq.github.io/skanvordy-18/en/"><img src="https://wobqqq.github.io/skanvordy-18/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Scanwords for Adults</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Scanwords and word searches 18+ with cheeky clues: flirting, bars, casino. Hosted by Madame Rosa.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.adultscanwords.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119606009">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-18/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119606009">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-18/en/privacy.html">Privacy</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#ff6fae">
   <a class="head" href="https://wobqqq.github.io/slova-otaku/en/"><img src="https://wobqqq.github.io/slova-otaku/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Otaku Words</h3><div class="badges"><span class="badge">Android</span></div></div></a>
@@ -434,7 +443,7 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#1f4d3a">
   <a class="head" href="https://wobqqq.github.io/sortirovochnaya/en/"><img src="https://wobqqq.github.io/sortirovochnaya/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Sorting Yard</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>A Soviet railway puzzle: build the train by the waybill, 300 trains over six eras, from steam to the ER200.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.sortingyard.game">Get it on RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119630507">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/sortirovochnaya/en/privacy.html">Privacy</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Coming soon to RuStore"><span class="spark" aria-hidden="true">✨</span>Coming soon to RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119630507">Get it on AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/sortirovochnaya/en/privacy.html">Privacy</a></div>
 </li>
 </ul>
 <nav class="pager" aria-label="Pages" data-prev="Previous page" data-next="Next page" hidden></nav>

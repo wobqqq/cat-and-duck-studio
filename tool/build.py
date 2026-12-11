@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('matem-zagadki', 'game', {
+        'ru': ('Математические Загадки: Пираты', 'Загадки на логику, как в журналах головоломок: в треугольнике, штурвале или на весах числа связаны одним правилом, а одно пропущено. Найди закономерность и открой сундук пиратов. 300 загадок на островах, попугай Флинт с подсказками, корабль и команда, загадка дня, без интернета.'),
+        'en': ('Math Riddles: Pirate Island', 'Logic math riddles like in puzzle magazines: in a triangle, a ship\'s wheel or on scales the numbers follow one rule and one is missing. Find the pattern and open the pirate chest. 300 riddles on the islands, Flint the parrot with hints, a ship and a crew, a riddle of the day, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.mathriddlespirates.game', '#1E7C82'),
     ('tajnye-pisma', 'game', {
         'ru': ('Криптограмма: Тайные Письма', 'Каждая буква письма стала числом: угадай букву, и она встанет во все свои клетки. Голубь Ефим везёт по старому почтовому тракту 2000 писем: пословицы и строки классиков, 100 станций, письмо дня, крупные буквы, без интернета.'),
         'en': ('Cryptogram: Sealed Letters', 'Every letter of a message became a number: guess one and it fills all its cells. Yefim the pigeon carries 1000 letters along an old post road: proverbs and classic lines, 50 stations, a letter of the day, large letters, plays offline.')},

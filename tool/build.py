@@ -249,6 +249,7 @@ APPGALLERY = {
     'neonovye-strelki': 'https://appgallery.huawei.com/app/C120188367',
     'sudoku-sova': 'https://appgallery.huawei.com/app/C120201151',
     'slova-iz-bukv': 'https://appgallery.huawei.com/app/C120201339',
+    'otkruti-bolt': 'https://appgallery.huawei.com/app/C120150531',
 }
 
 T = {

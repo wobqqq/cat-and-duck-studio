@@ -31,6 +31,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('pasyans-piramida', 'game', {
+        'ru': ('Пасьянс Пирамида: Вокруг Света', 'Классический пасьянс «Пирамида»: убирай пары карт с суммой 13, король уходит один. Енот Тимофей летит на воздушном шаре через 15 стран, 600 раскладов по силуэтам местных построек, крупные карты, рейс дня, без таймера и без интернета.'),
+        'en': ('Pyramid Solitaire: World Trip', 'Classic pyramid solitaire: remove pairs of cards that add up to 13, kings go alone. Timothy the raccoon flies a balloon through 15 countries, 600 deals shaped like local landmarks, big cards, a daily flight, no timer, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.pyramidworldtrip.game', '#2E6FB5'),
     ('neonovye-strelki', 'game', {
         'ru': ('Неоновые Стрелки: Лабиринт', 'Тапни неоновую трубку, и она уедет по своей стрелке, если путь свободен. Найди правильный порядок, очисти лабиринт и зажги силуэт неоновой вывеской: 200 уровней в 10 районах ночного города, вывеска дня, без таймера и без интернета.'),
         'en': ('Neon Arrows: Escape Maze', 'Tap a neon tube and it slides out along its arrow if the way is clear. Find the right order, clear the maze and light the shape up as a neon sign: 200 levels in 10 night-city districts, a daily sign, no timer, plays offline.')},

@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('kalejdoskop', 'game', {
+        'ru': ('Залей Цветом: Калейдоскоп', 'Загляни в латунный калейдоскоп: выбери стекло, тапни кусок узора, и он перекрасится и сольётся с соседями. Залей узор одним цветом за наименьшее число ходов: 300 узоров в 15 трубках, зеркальный и тройной ход, узор дня, лупа лиса Фрола, без таймера и без интернета.'),
+        'en': ('Color Flood: Kaleidoscope', 'Look into a brass kaleidoscope: pick a glass, tap a piece of the pattern, and it changes colour and merges with its neighbours. Flood the pattern with one colour in the fewest moves: 300 patterns in 15 tubes, mirror and triple moves, a daily pattern, Frol the fox\'s loupe, no timer, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.colorfloodkaleido.game', '#8A3F9C'),
     ('chislovoj-krossvord', 'game', {
         'ru': ('Числовой Кроссворд: Бобёр', 'Кроссворд из примеров: они пересекаются по числам, как слова. Расставь плашки, чтобы сошлись все равенства, от сложения до порядка действий. Бобёр Боря строит деревню на реке: 240 чертежей в 12 постройках, свободная стройка, чертёж дня, подсказки с объяснением, без интернета.'),
         'en': ('Math Crossword: Beaver Builder', 'A crossword of equations that cross at numbers like words. Place the tiles so every equation works out, from addition to the order of operations. Bory the beaver builds a river village: 240 blueprints in 12 buildings, free build, a blueprint of the day, hints that explain, plays offline.')},

@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('koralovye-linii', 'game', {
+        'ru': ('Линии Красок: Коралловый Риф', 'Поставь свои точки на ветви побелевших кораллов и пусти краску: она бежит по линиям, делится на развилках и останавливается, встретив краску соседа. Займи нужную долю, и риф оживёт. 240 уровней в 12 главах, течение дня, свой риф и 60 обитателей, морской конёк Гоша с подсказками, без интернета.'),
+        'en': ('Paint Lines: Coral Reef', 'Place your dots on bleached coral branches and let the paint go: it runs along the lines, splits at forks and stops where it meets a rival\'s paint. Claim enough of the lines and the reef comes alive. 240 levels in 12 chapters, a daily current, your own reef and 60 sea creatures, hints from Gosha the seahorse, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.paintlinescoral.game', '#1FA2B8'),
     ('kalejdoskop', 'game', {
         'ru': ('Залей Цветом: Калейдоскоп', 'Загляни в латунный калейдоскоп: выбери стекло, тапни кусок узора, и он перекрасится и сольётся с соседями. Залей узор одним цветом за наименьшее число ходов: 300 узоров в 15 трубках, зеркальный и тройной ход, узор дня, лупа лиса Фрола, без таймера и без интернета.'),
         'en': ('Color Flood: Kaleidoscope', 'Look into a brass kaleidoscope: pick a glass, tap a piece of the pattern, and it changes colour and merges with its neighbours. Flood the pattern with one colour in the fewest moves: 300 patterns in 15 tubes, mirror and triple moves, a daily pattern, Frol the fox\'s loupe, no timer, plays offline.')},

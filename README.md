@@ -56,3 +56,4 @@
 | ✉️ | [Cryptogram: Sealed Letters](https://wobqqq.github.io/tajnye-pisma/en/) |
 | 🎈 | [Pyramid Solitaire: World Trip](https://wobqqq.github.io/pasyans-piramida/en/) |
 | 💠 | [Color Flood: Kaleidoscope](https://wobqqq.github.io/kalejdoskop/en/) |
+| 🪸 | [Paint Lines: Coral Reef](https://wobqqq.github.io/koralovye-linii/en/) |

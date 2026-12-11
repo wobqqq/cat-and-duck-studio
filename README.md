@@ -55,3 +55,4 @@
 | 🦜 | [Math Riddles: Pirate Island](https://wobqqq.github.io/matem-zagadki/en/) |
 | ✉️ | [Cryptogram: Sealed Letters](https://wobqqq.github.io/tajnye-pisma/en/) |
 | 🎈 | [Pyramid Solitaire: World Trip](https://wobqqq.github.io/pasyans-piramida/en/) |
+| 💠 | [Color Flood: Kaleidoscope](https://wobqqq.github.io/kalejdoskop/en/) |

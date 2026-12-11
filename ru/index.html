@@ -78,6 +78,15 @@ header.top { display: flex; align-items: center; justify-content: space-between;
 .btn { display: flex; align-items: center; justify-content: center; text-align: center; padding: 9px 12px; border-radius: 14px; background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 14px; line-height: 1.25; text-decoration: none; }
 .btn:hover { filter: brightness(1.08); }
 .card .stores { display: flex; flex-direction: column; gap: 8px; }
+.btn.soon { position: relative; overflow: hidden; cursor: default; background: var(--chip); color: var(--ink);
+  outline: 2px dashed color-mix(in srgb, var(--c, var(--accent)) 60%, transparent); outline-offset: -5px; }
+.btn.soon:hover { filter: none; }
+.btn.soon .spark { display: inline-block; margin-right: .35em; animation: spark 2.4s ease-in-out infinite; }
+.btn.soon::after { content: ""; position: absolute; inset: 0; pointer-events: none; transform: translateX(-110%);
+  background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, .55) 50%, transparent 65%); animation: shine 3.8s ease-in-out infinite; }
+@keyframes shine { 55%, 100% { transform: translateX(110%); } }
+@keyframes spark { 50% { transform: scale(1.25) rotate(12deg); } }
+@media (prefers-reduced-motion: reduce) { .btn.soon::after { display: none; } .btn.soon .spark { animation: none; } }
 .btn.ghost { background: var(--chip); color: var(--ink); }
 .card .legal { font-size: 13px; color: var(--soft); }
 .pager { display: flex; justify-content: center; align-items: center; gap: 6px; flex-wrap: wrap; margin: 28px 0 0; }
@@ -214,62 +223,62 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#2FA7A0">
   <a class="head" href="https://wobqqq.github.io/pary-chisel/"><img src="https://wobqqq.github.io/pary-chisel/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Пары Чисел: Морские Камушки</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Знакомые с детства «семечки» на тёплом морском берегу: убирай пары одинаковых чисел или дающих 10, зови прилив, когда пары кончились. 300 уровней в 15 бухтах, шкатулка пляжных камней, бухта дня, без интернета.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.numbermatchpebbles.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/detail?id=com.numbermatchpebbles.game">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/pary-chisel/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><span class="btn soon" title="Скоро в AppGallery"><span class="spark" aria-hidden="true">✨</span>Скоро в AppGallery</span></span><a class="legal" href="https://wobqqq.github.io/pary-chisel/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#2E6FB5">
   <a class="head" href="https://wobqqq.github.io/pasyans-piramida/"><img src="https://wobqqq.github.io/pasyans-piramida/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Пасьянс Пирамида: Вокруг Света</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Классический пасьянс «Пирамида»: убирай пары карт с суммой 13, король уходит один. Енот Тимофей летит на воздушном шаре через 15 стран, 600 раскладов по силуэтам местных построек, крупные карты, рейс дня, без таймера и без интернета.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.pyramidworldtrip.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/detail?id=com.pyramidworldtrip.game">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/pasyans-piramida/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><span class="btn soon" title="Скоро в AppGallery"><span class="spark" aria-hidden="true">✨</span>Скоро в AppGallery</span></span><a class="legal" href="https://wobqqq.github.io/pasyans-piramida/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#FF3EA5">
   <a class="head" href="https://wobqqq.github.io/neonovye-strelki/"><img src="https://wobqqq.github.io/neonovye-strelki/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Неоновые Стрелки: Лабиринт</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Тапни неоновую трубку, и она уедет по своей стрелке, если путь свободен. Найди правильный порядок, очисти лабиринт и зажги силуэт неоновой вывеской: 200 уровней в 10 районах ночного города, вывеска дня, без таймера и без интернета.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.neonarrows.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120188367">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/neonovye-strelki/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120188367">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/neonovye-strelki/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#3A7CA5">
   <a class="head" href="https://wobqqq.github.io/slova-iz-bukv/"><img src="https://wobqqq.github.io/slova-iz-bukv/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Слова из Букв: Кроссворд</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Проведи пальцем по буквам на венке из листьев, и слово встанет в мини-кроссворд. Путешествие по природе России от берёзовой рощи до Байкала и Камчатки, 200 уровней, Слово дня, акварельный Полевой дневник, без таймера и без интернета.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.wordsfromletters.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120201339">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/slova-iz-bukv/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120201339">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/slova-iz-bukv/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#3A2E5C">
   <a class="head" href="https://wobqqq.github.io/sudoku-sova/"><img src="https://wobqqq.github.io/sudoku-sova/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Судоку: Мудрая Сова</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Классическое судоку с крупными цифрами в ночной библиотеке совы: подсказка показывает, где смотреть, и объясняет приём. Шесть уровней от новичка до мудреца, башня из 200 головоломок с уроками, задача луны каждый день, без интернета.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.sudokuwiseowl.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120201151">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/sudoku-sova/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120201151">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/sudoku-sova/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#d9734e">
   <a class="head" href="https://wobqqq.github.io/kotiki-na-plede/"><img src="https://wobqqq.github.io/kotiki-na-plede/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Котики на Пледе: Логика</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Уютная логическая головоломка: уложи спящих котиков на лоскутный плед, по одному в каждый ряд, столбец и лоскут, чтобы они не касались друг друга. 200 пледов, 40 котиков, бабушкины подсказки, без интернета.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.catsquilt.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120187551">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kotiki-na-plede/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120187551">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kotiki-na-plede/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#3a9a4c">
   <a class="head" href="https://wobqqq.github.io/yashcherki-domoy/"><img src="https://wobqqq.github.io/yashcherki-domoy/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Ящерки Домой: Лабиринт</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Логическая головоломка-лабиринт: тяни ящерку за нос или за хвост, и она ползёт за пальцем по древнему храму в норку своего цвета. 200 уровней в 10 залах, бесконечные тропы, поляна с 40 породами ящерок, без таймера и без интернета.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.lizardhome.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/detail?id=com.lizardhome.game">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/yashcherki-domoy/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><span class="btn soon" title="Скоро в AppGallery"><span class="spark" aria-hidden="true">✨</span>Скоро в AppGallery</span></span><a class="legal" href="https://wobqqq.github.io/yashcherki-domoy/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#127C7A">
   <a class="head" href="https://wobqqq.github.io/otkruti-bolt/"><img src="https://wobqqq.github.io/otkruti-bolt/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Открути Болт: Часовщик</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Головоломка с болтами в мастерской часовщика: откручивай винты, и эмалевые пластины качаются, повисают и со звоном падают в ящик. 200 уровней, 20 старинных часов оживают на витрине, без таймеров и без интернета.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.screwclockmaker.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120150531">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/otkruti-bolt/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120150531">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/otkruti-bolt/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#3ec7e8">
   <a class="head" href="https://wobqqq.github.io/piksel-utki/"><img src="https://wobqqq.github.io/piksel-utki/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Пиксель Утки: Головоломка</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Резиновые уточки плывут по кругу ванны и брызгают краской в пиксельную картинку: выбирай, кого выпустить первым. 200 картинок в десяти комнатах, галерея панно, уточки в костюмах, без таймеров и без интернета.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.pixelducks.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120071493">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/piksel-utki/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120071493">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/piksel-utki/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#f28c38">
   <a class="head" href="https://wobqqq.github.io/kotiki-madzhong/"><img src="https://wobqqq.github.io/kotiki-madzhong/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Маджонг Котики: Три в ряд</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Уютный маджонг с котиками: собирай три одинаковые плитки на лежанке, и коты сладко засыпают, а раскладка в форме кота тает на глазах. 48 котов, 200 уровней, без таймеров и без интернета.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.kittytiles.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120068283">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kotiki-madzhong/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120068283">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kotiki-madzhong/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#1e4ba8">
   <a class="head" href="https://wobqqq.github.io/izraztsy/"><img src="https://wobqqq.github.io/izraztsy/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Изразцы: Блок Головоломка</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Блок головоломка 9х9 с фарфоровыми изразцами: ставь фигуры, собирай строки, столбцы и квадраты 3х3 и восстанавливай печи старинного дворца. 200 уровней с целями, Классика и узор дня.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.bluetileblocks.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120067905">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/izraztsy/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120067905">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/izraztsy/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#e0a526">
   <a class="head" href="https://wobqqq.github.io/pikselnye-valkirii/"><img src="https://wobqqq.github.io/pikselnye-valkirii/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Пиксельные валькирии</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Раннер с толпой и слияние: веди пиксельных валькирий через ворота с числами, расстреливай орды монстров и побеждай боссов. Между забегами сливай воительниц на острове-цитадели. 60 этапов, 8 героинь.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.pixelvalkyries.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120051401">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/pikselnye-valkirii/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120051401">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/pikselnye-valkirii/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#f2672e">
   <a class="head" href="https://wobqqq.github.io/kurer-rush/"><img src="https://wobqqq.github.io/kurer-rush/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Курьер Раш: Доставка на районе</h3><div class="badges"><span class="badge">Android</span></div></div></a>
@@ -279,22 +288,22 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#8b5cff">
   <a class="head" href="https://wobqqq.github.io/kult/"><img src="https://wobqqq.github.io/kult/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Культ: Мировое господство</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Стратегия-симулятор и кликер: нелепый тайный орден расползается по ночной Земле. Вербуй адептов, покупай догматы, отправляй агентов и держи Тревогу Бюро ниже 100 %. 300 сценариев.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.cultdomination.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120052145">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kult/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120052145">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kult/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#e08a3c">
   <a class="head" href="https://wobqqq.github.io/kotopulta/"><img src="https://wobqqq.github.io/kotopulta/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Котопульта</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Запускай пушистых котиков из катапульты в злых начальников, пока злость не растает в сердечках. Честная физика, 10 пород со своими умениями, 200 уровней в 16 местах и боссы.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.catapultcats.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C120007403">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kotopulta/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C120007403">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kotopulta/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#2a8fd6">
   <a class="head" href="https://wobqqq.github.io/kosmo-shchupaltsa/"><img src="https://wobqqq.github.io/kosmo-shchupaltsa/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Космо Щупальца</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Космическая физическая аркада: стреляй цветными щупальцами, раскачивайся между астероидами, круши станции Роя и вырывай генераторы реакторов. 10 секторов с боссами и бесконечный полёт.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.cosmotentacles.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119935443">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kosmo-shchupaltsa/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119935443">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kosmo-shchupaltsa/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#8c2a1c">
   <a class="head" href="https://wobqqq.github.io/epokha-znamen/"><img src="https://wobqqq.github.io/epokha-znamen/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Эпоха знамён</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Пошаговая стратегия о войне 1812 года: веди русскую армию от Немана до Парижа. Колонна, линия и каре, картечь и штыковой удар, 52 исторических боя.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.epochofbanners.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119871607">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/epokha-znamen/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119871607">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/epokha-znamen/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#b22222">
   <a class="head" href="https://wobqqq.github.io/stalnoy-front/"><img src="https://wobqqq.github.io/stalnoy-front/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Стальной фронт</h3><div class="badges"><span class="badge">Android</span></div></div></a>
@@ -304,7 +313,7 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#c98a2e">
   <a class="head" href="https://wobqqq.github.io/okopnyy-front/"><img src="https://wobqqq.github.io/okopnyy-front/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Окопный фронт</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Пошаговая стратегия Первой мировой: прорви окопы за Россию, Францию или Британию. Огневой вал, проволока, газ, первые танки и конница на гексах.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.trenchfront.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119927777">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/okopnyy-front/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119927777">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/okopnyy-front/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#e2b45a">
   <a class="head" href="https://wobqqq.github.io/klass-13/"><img src="https://wobqqq.github.io/klass-13/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Класс №13</h3><div class="badges"><span class="badge">Android</span></div></div></a>
@@ -314,22 +323,22 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#7a1f2b">
   <a class="head" href="https://wobqqq.github.io/peremotka-90/"><img src="https://wobqqq.github.io/peremotka-90/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Перемотка девяностых</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Ламповая ASMR-головоломка из 90-х: распутай зажёванную плёнку, смотай её карандашом и включи магнитофон. 300 кассет и своя музыка в духе 90-х.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.rewind90s.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119829613">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/peremotka-90/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119829613">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/peremotka-90/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#5b4bb8">
   <a class="head" href="https://wobqqq.github.io/kot-na-klave/"><img src="https://wobqqq.github.io/kot-na-klave/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Кот на клаве</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Уютная головоломка: пушистый кот уснул на клавиатуре — уложи его лапки и перенеси на подушку, не разбудив. 300 уровней, 40 окрасов и десятки клавиатур.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.catonkeyboard.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119830293">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kot-na-klave/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119830293">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/kot-na-klave/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#2fa37f">
   <a class="head" href="https://wobqqq.github.io/lift-v-panelke/"><img src="https://wobqqq.github.io/lift-v-panelke/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Лифт в панельке</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Головоломка про лифтёра панельки: развези соседей по этажам, следи за весами и не перегрузи старый лифт. 300 уровней, до 16 этажей и четырёх подъездов, баба Зина с рассадой и поломки «ЖЭК-хардкор».</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.panelhouselift.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119830785">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/lift-v-panelke/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119830785">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/lift-v-panelke/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#c0603a">
   <a class="head" href="https://wobqqq.github.io/po-pogode/"><img src="https://wobqqq.github.io/po-pogode/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>По погоде</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Головоломка-одевалка: выгляни в окно и одень героя по погоде, чтобы было тепло, сухо и не жарко. 200 уровней, 20 городов от −40 до +38, 76 вещей в 15 слоях и 9 соседей.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.weatherdressup.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119830089">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/po-pogode/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119830089">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/po-pogode/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#38c6f4">
   <a class="head" href="https://wobqqq.github.io/zatyazhnoy-pryzhok/"><img src="https://wobqqq.github.io/zatyazhnoy-pryzhok/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Затяжной прыжок</h3><div class="badges"><span class="badge">Android</span></div></div></a>
@@ -339,7 +348,7 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#4e7a34">
   <a class="head" href="https://wobqqq.github.io/tihaya-ohota/"><img src="https://wobqqq.github.io/tihaya-ohota/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Тихая Охота</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Уютная грибная головоломка: собирай настоящие грибы лесов России и Беларуси в корзину и не перепутай с ядовитыми двойниками. 300 полян, 150 видов и справочник грибника.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.tihayaohota.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119721615">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/tihaya-ohota/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119721615">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/tihaya-ohota/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#d3263a">
   <a class="head" href="https://wobqqq.github.io/dveri-zakryvayutsya/"><img src="https://wobqqq.github.io/dveri-zakryvayutsya/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Осторожно, двери закрываются!</h3><div class="badges"><span class="badge">Android</span></div></div></a>
@@ -349,22 +358,22 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#5e6b3a">
   <a class="head" href="https://wobqqq.github.io/garazh-deda/"><img src="https://wobqqq.github.io/garazh-deda/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Гараж деда</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Уютная головоломка: разложи дедовский хлам по полкам так, чтобы всё влезло — банки в ряд, ключи от большого к малому, тяжёлое вниз. 300 уровней в шести местах и 150 вещей.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.grandpasgarage.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119835181">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/garazh-deda/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119835181">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/garazh-deda/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#d4553a">
   <a class="head" href="https://wobqqq.github.io/skanvordy-kukhnya/"><img src="https://wobqqq.github.io/skanvordy-kukhnya/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Кулинарные сканворды</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Уютные сканворды только про еду: блюда, продукты, специи и напитки на тёплой деревянной кухне шефа Тимофея. 300 сканвордов, 300 филвордов и книга рецептов.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.foodscanwords.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119835571">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-kukhnya/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119835571">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-kukhnya/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#ffc21a">
   <a class="head" href="https://wobqqq.github.io/skanvordy-avto/"><img src="https://wobqqq.github.io/skanvordy-avto/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Авто Сканворды</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Сканворды и филворды для водителей: устройство авто, марки, ПДД и дорога. За каждый выпуск — деталь в виртуальный гараж на 50 машин. Ведёт механик дядя Миша.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.carscanwords.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119835957">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-avto/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119835957">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-avto/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#c8743a">
   <a class="head" href="https://wobqqq.github.io/banny-den/"><img src="https://wobqqq.github.io/banny-den/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Банный день</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Уютная игра про русскую баню: поддай парку на раскалённые камни, направь облако на гостя, отпарь веником, окуни в купель и напои чаем. 300 смен от баньки у речки до Царской бани.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.bathhousemaster.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119831133">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/banny-den/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119831133">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/banny-den/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#ffd25a">
   <a class="head" href="https://wobqqq.github.io/bag-of-bags/"><img src="https://wobqqq.github.io/bag-of-bags/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Пакет с пакетами</h3><div class="badges"><span class="badge">Android</span></div></div></a>
@@ -409,12 +418,12 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#d42a1f">
   <a class="head" href="https://wobqqq.github.io/skanvordy-sssr/"><img src="https://wobqqq.github.io/skanvordy-sssr/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Сканворды из СССР</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Сканворды и филворды о советской жизни: кино, мультики, гастроном, космос. Ведёт дядя Миша из киоска.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.sovietscanwords.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119605979">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-sssr/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119605979">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-sssr/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#8e1f4f">
   <a class="head" href="https://wobqqq.github.io/skanvordy-18/"><img src="https://wobqqq.github.io/skanvordy-18/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Сканворды для взрослых</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Сканворды и филворды 18+ с пикантными вопросами: флирт, застолье, казино. Вечер ведёт мадам Роза.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.adultscanwords.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119606009">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-18/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119606009">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/skanvordy-18/privacy.html">Конфиденциальность</a></div>
 </li>
 <li class="card" data-p="android" style="--c:#ff6fae">
   <a class="head" href="https://wobqqq.github.io/slova-otaku/"><img src="https://wobqqq.github.io/slova-otaku/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Слова Отаку</h3><div class="badges"><span class="badge">Android</span></div></div></a>
@@ -434,7 +443,7 @@ a.pill:hover { color: var(--vk); }
 <li class="card" data-p="android" style="--c:#1f4d3a">
   <a class="head" href="https://wobqqq.github.io/sortirovochnaya/"><img src="https://wobqqq.github.io/sortirovochnaya/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>Сортировочная</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>Головоломка про советскую железную дорогу: собери поезд по натурному листу, 300 составов в шести эпохах, от паровозов до ЭР200.</p>
-  <div class="actions"><span class="stores"><a class="btn" href="https://www.rustore.ru/catalog/app/com.sortingyard.game">Скачать в RuStore</a><a class="btn" href="https://appgallery.huawei.com/app/C119630507">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/sortirovochnaya/privacy.html">Конфиденциальность</a></div>
+  <div class="actions"><span class="stores"><span class="btn soon" title="Скоро в RuStore"><span class="spark" aria-hidden="true">✨</span>Скоро в RuStore</span><a class="btn" href="https://appgallery.huawei.com/app/C119630507">Скачать в AppGallery</a></span><a class="legal" href="https://wobqqq.github.io/sortirovochnaya/privacy.html">Конфиденциальность</a></div>
 </li>
 </ul>
 <nav class="pager" aria-label="Страницы" data-prev="Предыдущая страница" data-next="Следующая страница" hidden></nav>

@@ -4,6 +4,7 @@ Game pages and privacy policies stay on https://wobqqq.github.io/<slug>/."""
 import json
 import pathlib
 import sys
+import urllib.request
 
 SITE = pathlib.Path(sys.argv[1])
 
@@ -260,6 +261,28 @@ APPGALLERY = {
     'otkruti-bolt': 'https://appgallery.huawei.com/app/C120150531',
 }
 
+CATALOG = 'https://wobqqq.github.io/catalog/v1/'
+
+
+def live_slugs():
+    """{store: slugs live there}: the published "Other games" catalog (PUBLISHED.md of the
+    orchestrator), read from the wobqqq.github.io clone next to this repo, else from the web.
+    A store where a game is not live yet gets a "Coming soon" badge instead of its button."""
+    out = {}
+    for store in ('rustore', 'appgallery'):
+        local = SITE.resolve().parent / 'wobqqq.github.io/catalog/v1' / f'{store}.json'
+        if local.exists():
+            doc = json.loads(local.read_text(encoding='utf-8'))
+        else:
+            req = urllib.request.Request(CATALOG + f'{store}.json', headers={'User-Agent': 'CatDuckStudioBuild'})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                doc = json.loads(r.read())
+        out[store] = {g['slug'] for g in doc['games']}
+    return out
+
+
+LIVE = live_slugs()
+
 T = {
     'ru': {
         'title': 'Cat & Duck Studio — уютные игры и приложения',
@@ -268,7 +291,8 @@ T = {
         'lead': 'Делаем спокойные игры, в которые приятно возвращаться: головоломки, слова и дачу. Играть можно без интернета и без регистрации.',
         'all': 'Все', 'android': 'Android', 'web': 'Веб',
         'games': 'Игры', 'soon': 'скоро',
-        'store': 'Скачать в RuStore', 'gallery': 'Скачать в AppGallery', 'more': 'Подробнее',
+        'store': 'Скачать в RuStore', 'gallery': 'Скачать в AppGallery',
+        'store_soon': 'Скоро в RuStore', 'gallery_soon': 'Скоро в AppGallery', 'more': 'Подробнее',
         'privacy': 'Конфиденциальность',
         'web_title': 'Скоро в браузере',
         'web_text': 'Наши игры появятся в вебе: открыл страницу — и играешь, ничего не устанавливая.',
@@ -292,7 +316,8 @@ T = {
         'lead': 'We make calm games you like coming back to: puzzles, words and a country garden. Play offline, no sign-up.',
         'all': 'All', 'android': 'Android', 'web': 'Web',
         'games': 'Games', 'soon': 'soon',
-        'store': 'Get it on RuStore', 'gallery': 'Get it on AppGallery', 'more': 'Details',
+        'store': 'Get it on RuStore', 'gallery': 'Get it on AppGallery',
+        'store_soon': 'Coming soon to RuStore', 'gallery_soon': 'Coming soon to AppGallery', 'more': 'Details',
         'privacy': 'Privacy',
         'web_title': 'Coming to the browser',
         'web_text': 'Our games are coming to the web: open the page and play, nothing to install.',
@@ -369,6 +394,15 @@ header.top { display: flex; align-items: center; justify-content: space-between;
 .btn { display: flex; align-items: center; justify-content: center; text-align: center; padding: 9px 12px; border-radius: 14px; background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 14px; line-height: 1.25; text-decoration: none; }
 .btn:hover { filter: brightness(1.08); }
 .card .stores { display: flex; flex-direction: column; gap: 8px; }
+.btn.soon { position: relative; overflow: hidden; cursor: default; background: var(--chip); color: var(--ink);
+  outline: 2px dashed color-mix(in srgb, var(--c, var(--accent)) 60%, transparent); outline-offset: -5px; }
+.btn.soon:hover { filter: none; }
+.btn.soon .spark { display: inline-block; margin-right: .35em; animation: spark 2.4s ease-in-out infinite; }
+.btn.soon::after { content: ""; position: absolute; inset: 0; pointer-events: none; transform: translateX(-110%);
+  background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, .55) 50%, transparent 65%); animation: shine 3.8s ease-in-out infinite; }
+@keyframes shine { 55%, 100% { transform: translateX(110%); } }
+@keyframes spark { 50% { transform: scale(1.25) rotate(12deg); } }
+@media (prefers-reduced-motion: reduce) { .btn.soon::after { display: none; } .btn.soon .spark { animation: none; } }
 .btn.ghost { background: var(--chip); color: var(--ink); }
 .card .legal { font-size: 13px; color: var(--soft); }
 .pager { display: flex; justify-content: center; align-items: center; gap: 6px; flex-wrap: wrap; margin: 28px 0 0; }
@@ -545,6 +579,11 @@ def page(lang):
     switch = (f'<nav class="switch" aria-label="Language"><a href="{en_href}" hreflang="en"'
               f'{" aria-current=\"page\"" if lang == "en" else ""}>EN</a><a href="{ru_href}" hreflang="ru"'
               f'{" aria-current=\"page\"" if lang == "ru" else ""}>RU</a></nav>')
+    def store_btn(slug, store, url, text, soon):
+        if slug in LIVE[store]:
+            return f'<a class="btn" href="{url}">{text}</a>'
+        return f'<span class="btn soon" title="{soon}"><span class="spark" aria-hidden="true">✨</span>{soon}</span>'
+
     cards = []
     for slug, _kind, names, store, color in GAMES:
         name, text = names[lang]
@@ -553,7 +592,7 @@ def page(lang):
         cards.append(f'''<li class="card" data-p="android" style="--c:{color}">
   <a class="head" href="{games}{slug}/{home}"><img src="{games}{slug}/icon_512.png" alt="" width="72" height="72" loading="lazy"><div><h3>{name}</h3><div class="badges"><span class="badge">Android</span></div></div></a>
   <p>{text}</p>
-  <div class="actions"><span class="stores"><a class="btn" href="{store}">{t['store']}</a><a class="btn" href="{gallery}">{t['gallery']}</a></span><a class="legal" href="{games}{slug}/{priv}">{t['privacy']}</a></div>
+  <div class="actions"><span class="stores">{store_btn(slug, 'rustore', store, t['store'], t['store_soon'])}{store_btn(slug, 'appgallery', gallery, t['gallery'], t['gallery_soon'])}</span><a class="legal" href="{games}{slug}/{priv}">{t['privacy']}</a></div>
 </li>''')
     home_url = 'https://wobqqq.github.io/cat-and-duck-studio/'
     alt = (f'<link rel="alternate" hreflang="en" href="{home_url}">'

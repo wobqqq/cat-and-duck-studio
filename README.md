@@ -51,5 +51,6 @@
 | 🌿 | [Words from Letters: Nature](https://wobqqq.github.io/slova-iz-bukv/en/) |
 | 🏮 | [Neon Arrows: Escape Maze](https://wobqqq.github.io/neonovye-strelki/en/) |
 | 🪨 | [Number Match: Sea Pebbles](https://wobqqq.github.io/pary-chisel/en/) |
+| 🦜 | [Math Riddles: Pirate Island](https://wobqqq.github.io/matem-zagadki/en/) |
 | ✉️ | [Cryptogram: Sealed Letters](https://wobqqq.github.io/tajnye-pisma/en/) |
 | 🎈 | [Pyramid Solitaire: World Trip](https://wobqqq.github.io/pasyans-piramida/en/) |

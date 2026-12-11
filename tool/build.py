@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('chislovoj-krossvord', 'game', {
+        'ru': ('Числовой Кроссворд: Бобёр', 'Кроссворд из примеров: они пересекаются по числам, как слова. Расставь плашки, чтобы сошлись все равенства, от сложения до порядка действий. Бобёр Боря строит деревню на реке: 240 чертежей в 12 постройках, свободная стройка, чертёж дня, подсказки с объяснением, без интернета.'),
+        'en': ('Math Crossword: Beaver Builder', 'A crossword of equations that cross at numbers like words. Place the tiles so every equation works out, from addition to the order of operations. Bory the beaver builds a river village: 240 blueprints in 12 buildings, free build, a blueprint of the day, hints that explain, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.mathcrossbeaver.game', '#1F4E8C'),
     ('matem-zagadki', 'game', {
         'ru': ('Математические Загадки: Пираты', 'Загадки на логику, как в журналах головоломок: в треугольнике, штурвале или на весах числа связаны одним правилом, а одно пропущено. Найди закономерность и открой сундук пиратов. 300 загадок на островах, попугай Флинт с подсказками, корабль и команда, загадка дня, без интернета.'),
         'en': ('Math Riddles: Pirate Island', 'Logic math riddles like in puzzle magazines: in a triangle, a ship\'s wheel or on scales the numbers follow one rule and one is missing. Find the pattern and open the pirate chest. 300 riddles on the islands, Flint the parrot with hints, a ship and a crew, a riddle of the day, plays offline.')},

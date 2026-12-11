@@ -31,6 +31,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('pary-chisel', 'game', {
+        'ru': ('Пары Чисел: Морские Камушки', 'Знакомые с детства «семечки» на тёплом морском берегу: убирай пары одинаковых чисел или дающих 10, зови прилив, когда пары кончились. 300 уровней в 15 бухтах, шкатулка пляжных камней, бухта дня, без интернета.'),
+        'en': ('Number Match: Sea Pebbles', 'The classic number pairs game on a warm seashore: clear pairs of equal numbers or numbers that make 10, call the tide when pairs run out. 300 levels in 15 bays, a box of beach stones, a Bay of the day, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.numbermatchpebbles.game', '#2FA7A0'),
     ('pasyans-piramida', 'game', {
         'ru': ('Пасьянс Пирамида: Вокруг Света', 'Классический пасьянс «Пирамида»: убирай пары карт с суммой 13, король уходит один. Енот Тимофей летит на воздушном шаре через 15 стран, 600 раскладов по силуэтам местных построек, крупные карты, рейс дня, без таймера и без интернета.'),
         'en': ('Pyramid Solitaire: World Trip', 'Classic pyramid solitaire: remove pairs of cards that add up to 13, kings go alone. Timothy the raccoon flies a balloon through 15 countries, 600 deals shaped like local landmarks, big cards, a daily flight, no timer, plays offline.')},

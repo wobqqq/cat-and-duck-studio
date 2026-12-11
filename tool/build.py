@@ -247,6 +247,8 @@ APPGALLERY = {
     'izraztsy': 'https://appgallery.huawei.com/app/C120067905',
     'kotiki-na-plede': 'https://appgallery.huawei.com/app/C120187551',
     'neonovye-strelki': 'https://appgallery.huawei.com/app/C120188367',
+    'sudoku-sova': 'https://appgallery.huawei.com/app/C120201151',
+    'slova-iz-bukv': 'https://appgallery.huawei.com/app/C120201339',
 }
 
 T = {

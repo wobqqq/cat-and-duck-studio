@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('tajnye-pisma', 'game', {
+        'ru': ('Криптограмма: Тайные Письма', 'Каждая буква письма стала числом: угадай букву, и она встанет во все свои клетки. Голубь Ефим везёт по старому почтовому тракту 2000 писем: пословицы и строки классиков, 100 станций, письмо дня, крупные буквы, без интернета.'),
+        'en': ('Cryptogram: Sealed Letters', 'Every letter of a message became a number: guess one and it fills all its cells. Yefim the pigeon carries 1000 letters along an old post road: proverbs and classic lines, 50 stations, a letter of the day, large letters, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.cryptogramletters.game', '#1F4D3A'),
     ('pary-chisel', 'game', {
         'ru': ('Пары Чисел: Морские Камушки', 'Знакомые с детства «семечки» на тёплом морском берегу: убирай пары одинаковых чисел или дающих 10, зови прилив, когда пары кончились. 300 уровней в 15 бухтах, шкатулка пляжных камней, бухта дня, без интернета.'),
         'en': ('Number Match: Sea Pebbles', 'The classic number pairs game on a warm seashore: clear pairs of equal numbers or numbers that make 10, call the tide when pairs run out. 300 levels in 15 bays, a box of beach stones, a Bay of the day, plays offline.')},

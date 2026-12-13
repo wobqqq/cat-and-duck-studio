@@ -60,3 +60,4 @@
 | 🎭 | [Nonograms: Fairy Tale Theater](https://wobqqq.github.io/teatr-skazok/en/) |
 | 🪵 | [Silhouette Blocks: Wooden Toys](https://wobqqq.github.io/siluety/en/) |
 | 📒 | [Pixel Puzzle: Sticker Album](https://wobqqq.github.io/albom-naklejek/en/) |
+| 🦢 | [Tangram: Origami](https://wobqqq.github.io/tangram-origami/en/) |

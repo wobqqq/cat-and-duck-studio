@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('siluety', 'game', {
+        'ru': ('Силуэты из Блоков: Игрушки', 'Собери силуэт деревянной игрушки из брусков разной формы, точно, без пустот и лишнего, и игрушка оживёт: медведь стучит молотом, курочки клюют, конь качается. 300 уровней в 15 ярмарках, своя ярмарка с каруселью, заказ дня, без таймера и без интернета.'),
+        'en': ('Silhouette Blocks: Wooden Toys', 'Fill a wooden toy\'s silhouette with blocks of different shapes, exactly, no gaps and nothing sticking out, and the toy comes alive: the bear hits the anvil, the hens peck, the horse rocks. 300 levels in 15 fairs, a fair of your own with a carousel, a daily order, no timer, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.silhouettetoys.game', '#C8322B'),
     ('teatr-skazok', 'game', {
         'ru': ('Японские Кроссворды: Сказки', 'Японские кроссворды, в которых числа превращаются в картинку. Чёрно-белые становятся фигурами теневого театра, цветные — расписными декорациями, а собранный альбом сказки мышонок Тиша играет как спектакль. 40 сказок и больше тысячи головоломок от 5×5 до 30×30, суфлёр с подсказками, афиша дня, без интернета.'),
         'en': ('Nonograms: Fairy Tale Theater', 'Nonograms where numbers turn into a picture. Black and white ones become shadow theater figures, color ones become painted scenery, and a finished fairy tale album is staged as a play by Tisha the mouse. 40 fairy tales and over a thousand puzzles from 5×5 to 30×30, a prompter with hints, a daily poster, plays offline.')},

@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('albom-naklejek', 'game', {
+        'ru': ('Пиксель Пазл: Альбом Наклеек', 'Собирай пиксельные картинки из цветных кусочков, подбирая их по форме и по цвету: когда встанет последний, картинка заблестит, отклеится и прилипнет в альбом. 200 наклеек на 10 страницах, страница оживает и становится голографической, наклейка дня, хомяк Бусик с подсказками, без интернета.'),
+        'en': ('Pixel Puzzle: Sticker Album', 'Build pixel pictures from coloured pieces, matching shape and colour: when the last one clicks in, the picture shines, peels off and sticks into your album. 200 stickers on 10 pages, full pages come alive and turn holographic, a daily sticker, Busik the hamster with hints, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.pixelstickeralbum.game', '#FF5FA2'),
     ('siluety', 'game', {
         'ru': ('Силуэты из Блоков: Игрушки', 'Собери силуэт деревянной игрушки из брусков разной формы, точно, без пустот и лишнего, и игрушка оживёт: медведь стучит молотом, курочки клюют, конь качается. 300 уровней в 15 ярмарках, своя ярмарка с каруселью, заказ дня, без таймера и без интернета.'),
         'en': ('Silhouette Blocks: Wooden Toys', 'Fill a wooden toy\'s silhouette with blocks of different shapes, exactly, no gaps and nothing sticking out, and the toy comes alive: the bear hits the anvil, the hens peck, the horse rocks. 300 levels in 15 fairs, a fair of your own with a carousel, a daily order, no timer, plays offline.')},

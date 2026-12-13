@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('teatr-skazok', 'game', {
+        'ru': ('Японские Кроссворды: Сказки', 'Японские кроссворды, в которых числа превращаются в картинку. Чёрно-белые становятся фигурами теневого театра, цветные — расписными декорациями, а собранный альбом сказки мышонок Тиша играет как спектакль. 40 сказок и больше тысячи головоломок от 5×5 до 30×30, суфлёр с подсказками, афиша дня, без интернета.'),
+        'en': ('Nonograms: Fairy Tale Theater', 'Nonograms where numbers turn into a picture. Black and white ones become shadow theater figures, color ones become painted scenery, and a finished fairy tale album is staged as a play by Tisha the mouse. 40 fairy tales and over a thousand puzzles from 5×5 to 30×30, a prompter with hints, a daily poster, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.nonogramtheater.game', '#8E1B2E'),
     ('koralovye-linii', 'game', {
         'ru': ('Линии Красок: Коралловый Риф', 'Поставь свои точки на ветви побелевших кораллов и пусти краску: она бежит по линиям, делится на развилках и останавливается, встретив краску соседа. Займи нужную долю, и риф оживёт. 240 уровней в 12 главах, течение дня, свой риф и 60 обитателей, морской конёк Гоша с подсказками, без интернета.'),
         'en': ('Paint Lines: Coral Reef', 'Place your dots on bleached coral branches and let the paint go: it runs along the lines, splits at forks and stops where it meets a rival\'s paint. Claim enough of the lines and the reef comes alive. 240 levels in 12 chapters, a daily current, your own reef and 60 sea creatures, hints from Gosha the seahorse, plays offline.')},

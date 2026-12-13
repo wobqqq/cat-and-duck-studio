@@ -415,12 +415,12 @@ header.top { display: flex; align-items: center; justify-content: space-between;
 .tabs button { border: 0; background: transparent; color: var(--soft); font: inherit; font-size: 15px; font-weight: 700; padding: 7px 14px; border-radius: 999px; cursor: pointer; }
 .tabs button[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 0 var(--edge); }
 .grid { scroll-margin-top: 16px; list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.card { position: relative; min-width: 0; background: var(--card); border-radius: 24px; padding: 18px 16px 16px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px; transition: transform .18s ease, box-shadow .18s ease; }
+.card { position: relative; min-width: 0; background: var(--card); border-radius: 24px; padding: 18px 16px 16px; box-shadow: var(--shadow); display: grid; grid-row: span 3; grid-template-rows: subgrid; grid-template-columns: minmax(0, 1fr); row-gap: 12px; transition: transform .18s ease, box-shadow .18s ease; }
 .card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 80px; border-radius: 24px 24px 0 0; background: linear-gradient(180deg, var(--c), transparent); opacity: .24; pointer-events: none; }
 .card:hover { transform: translateY(-4px); box-shadow: 0 2px 0 var(--edge), 0 18px 32px rgba(90, 55, 20, .14); }
 .card .head { position: relative; display: flex; gap: 12px; align-items: center; color: var(--ink); text-decoration: none; }
 .card img { display: block; width: 72px; height: 72px; border-radius: 18px; flex: none; box-shadow: 0 6px 14px rgba(90, 55, 20, .2); background: var(--chip); }
-.card .head > div { min-width: 0; flex: 1; }
+.card .head > div { min-width: 0; flex: 1; align-self: stretch; display: flex; flex-direction: column; justify-content: flex-end; }
 .card h3 { margin: 0; font-size: 18px; line-height: 1.22; font-weight: 800; overflow-wrap: break-word; text-wrap: pretty; }
 .card .badges { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
 .badge { font-size: 12px; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: var(--chip); color: var(--soft); }
@@ -447,7 +447,7 @@ header.top { display: flex; align-items: center; justify-content: space-between;
 .pager button[aria-current="page"] { background: var(--accent); color: var(--accent-ink); box-shadow: none; }
 .pager button:disabled { opacity: .4; cursor: default; }
 .pager .gap { color: var(--soft); padding: 0 4px; font-weight: 800; }
-.card.web { border: 2px dashed var(--edge); background: transparent; box-shadow: none; justify-content: center; text-align: center; align-items: center; min-height: 200px; }
+.card.web { display: flex; flex-direction: column; gap: 12px; border: 2px dashed var(--edge); background: transparent; box-shadow: none; justify-content: center; text-align: center; align-items: center; min-height: 200px; }
 .card.web p { flex: none; }
 .card.web::before { display: none; }
 .card.web .big { font-size: 44px; line-height: 1; }

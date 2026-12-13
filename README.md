@@ -58,3 +58,4 @@
 | 💠 | [Color Flood: Kaleidoscope](https://wobqqq.github.io/kalejdoskop/en/) |
 | 🪸 | [Paint Lines: Coral Reef](https://wobqqq.github.io/koralovye-linii/en/) |
 | 🎭 | [Nonograms: Fairy Tale Theater](https://wobqqq.github.io/teatr-skazok/en/) |
+| 🪵 | [Silhouette Blocks: Wooden Toys](https://wobqqq.github.io/siluety/en/) |

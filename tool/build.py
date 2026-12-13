@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('tangram-origami', 'game', {
+        'ru': ('Танграм: Оригами', 'Танграм из треугольников: заполни силуэт журавлика, лисы или лягушки кусочками цветной бумаги, точно, без пустот, и он сложится в настоящую фигурку оригами для твоего бумажного сада. 200 уровней в десяти зонах сада, поворот, переворот и двусторонняя бумага, фигурка дня, журавлик Юки с подсказками, без интернета.'),
+        'en': ('Tangram: Origami', 'A triangle tangram: fill the silhouette of a crane, a fox or a frog with pieces of coloured paper, exactly, no gaps, and it folds into real origami for your paper garden. 200 levels in ten garden areas, turning, flipping and two-sided paper, a daily figure, hints from Yuki the paper crane, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.tangramorigami.game', '#1D2A4D'),
     ('albom-naklejek', 'game', {
         'ru': ('Пиксель Пазл: Альбом Наклеек', 'Собирай пиксельные картинки из цветных кусочков, подбирая их по форме и по цвету: когда встанет последний, картинка заблестит, отклеится и прилипнет в альбом. 200 наклеек на 10 страницах, страница оживает и становится голографической, наклейка дня, хомяк Бусик с подсказками, без интернета.'),
         'en': ('Pixel Puzzle: Sticker Album', 'Build pixel pictures from coloured pieces, matching shape and colour: when the last one clicks in, the picture shines, peels off and sticks into your album. 200 stickers on 10 pages, full pages come alive and turn holographic, a daily sticker, Busik the hamster with hints, plays offline.')},

@@ -295,6 +295,7 @@ APPGALLERY = {
     'sudoku-sova': 'https://appgallery.huawei.com/app/C120201151',
     'slova-iz-bukv': 'https://appgallery.huawei.com/app/C120201339',
     'otkruti-bolt': 'https://appgallery.huawei.com/app/C120150531',
+    'yashcherki-domoy': 'https://appgallery.huawei.com/app/C120164121',
 }
 
 CATALOG = 'https://wobqqq.github.io/catalog/v1/'

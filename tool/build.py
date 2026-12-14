@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('syrnyj-labirint', 'game', {
+        'ru': ('Лабиринты: Сырный Замок', 'Лабиринты, прорезанные в сырных головах: веди пальцем красную нить, и мышонок-рыцарь Сырник побежит по ней мимо сонных котов-сторожей к сырной зале. Мир живёт по тактам: мостики поднимаются, кольца башни поворачиваются. 240 уровней в 12 главах, квадратные, круглые и сотовые лабиринты, дозор дня, подземелья, свой замок, без интернета.'),
+        'en': ('Mazes: Cheese Castle', 'Mazes cut into giant cheese wheels: draw a red thread with your finger and Sir Cheesy the mouse knight runs along it past sleepy guard cats to the cheese hall. The world moves in beats: bridges rise, tower rings turn. 240 levels in 12 chapters, square, round and honeycomb mazes, a daily patrol, dungeons, a castle of your own, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.cheesemazemouse.game', '#3A2C6B'),
     ('zheleynyy-zator', 'game', {
         'ru': ('Желейный Затор: Блоки', 'Головоломка с цветными блоками: тяни пальцем дрожащее желе, и каждый блок проскальзывает в ворота своего цвета. Найди порядок и разгрузи затор: 250 уровней в 10 цехах кондитерской, витрина подарков, 36 мармеладных мишек, подарок дня, без таймера и без интернета.'),
         'en': ('Jelly Jam: Block Escape', 'A colour block puzzle: drag wobbly jelly and each block squeezes out through the gate of its colour. Find the order and clear the jam: 250 levels in 10 candy workshops, a gift shop window, 36 jelly bears, a daily gift, no timer, plays offline.')},

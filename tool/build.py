@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('almaznaya-mozaika', 'game', {
+        'ru': ('Алмазная Мозаика: Клад Дракона', 'Алмазная мозаика в уютной пещере дракончика Огонька: выбирай мешочек и веди пальцем по картине, самоцветы сами ложатся на свои значки. Порядок цветов решает, уложишься ли в мазки. 200 картин в 10 залах, свободная кладка больших картин, мозаика дня, сокровищница растёт с каждой картиной, без интернета.'),
+        'en': ('Diamond Painting: Dragon Hoard', 'Diamond painting in the cosy cave of Ogonyok the little dragon: pick a pouch and swipe across the picture, the gems land on their numbers by themselves. The order of colours decides whether you fit the strokes. 200 pictures in 10 halls, free painting of big pictures, a daily mosaic, a hoard that grows with every picture, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.diamonddragonhoard.game', '#E0892A'),
     ('muravinye-tropy', 'game', {
         'ru': ('Соедини Точки: Муравейник', 'Соедини гнёзда одного цвета подземными ходами: ходы не пересекаются, а вся земля должна быть прокопана, и по готовым ходам побегут муравьи своих семей. 200 уровней на 10 этажах муравейника, ровно одно решение у каждого, ход дня, свой растущий муравейник, бригадир Кузя с подсказками, без интернета.'),
         'en': ('Connect Dots: Ant Trails', 'Link the nests of one colour with underground tunnels: tunnels never cross, every cell of soil is dug, and the ants of each family run along their tunnels. 200 levels on 10 floors of the anthill, exactly one solution each, a daily dig, an anthill of your own that grows, hints from Kuzya the foreman, plays offline.')},

@@ -63,3 +63,4 @@
 | 🦢 | [Tangram: Origami](https://wobqqq.github.io/tangram-origami/en/) |
 | 🐜 | [Connect Dots: Ant Trails](https://wobqqq.github.io/muravinye-tropy/en/) |
 | 💎 | [Diamond Painting: Dragon Hoard](https://wobqqq.github.io/almaznaya-mozaika/en/) |
+| 🍮 | [Jelly Jam: Block Escape](https://wobqqq.github.io/zheleynyy-zator/en/) |

@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('zheleynyy-zator', 'game', {
+        'ru': ('Желейный Затор: Блоки', 'Головоломка с цветными блоками: тяни пальцем дрожащее желе, и каждый блок проскальзывает в ворота своего цвета. Найди порядок и разгрузи затор: 250 уровней в 10 цехах кондитерской, витрина подарков, 36 мармеладных мишек, подарок дня, без таймера и без интернета.'),
+        'en': ('Jelly Jam: Block Escape', 'A colour block puzzle: drag wobbly jelly and each block squeezes out through the gate of its colour. Find the order and clear the jam: 250 levels in 10 candy workshops, a gift shop window, 36 jelly bears, a daily gift, no timer, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.jellyjamescape.game', '#FF8A2A'),
     ('almaznaya-mozaika', 'game', {
         'ru': ('Алмазная Мозаика: Клад Дракона', 'Алмазная мозаика в уютной пещере дракончика Огонька: выбирай мешочек и веди пальцем по картине, самоцветы сами ложатся на свои значки. Порядок цветов решает, уложишься ли в мазки. 200 картин в 10 залах, свободная кладка больших картин, мозаика дня, сокровищница растёт с каждой картиной, без интернета.'),
         'en': ('Diamond Painting: Dragon Hoard', 'Diamond painting in the cosy cave of Ogonyok the little dragon: pick a pouch and swipe across the picture, the gems land on their numbers by themselves. The order of colours decides whether you fit the strokes. 200 pictures in 10 halls, free painting of big pictures, a daily mosaic, a hoard that grows with every picture, plays offline.')},

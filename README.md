@@ -61,3 +61,4 @@
 | 🪵 | [Silhouette Blocks: Wooden Toys](https://wobqqq.github.io/siluety/en/) |
 | 📒 | [Pixel Puzzle: Sticker Album](https://wobqqq.github.io/albom-naklejek/en/) |
 | 🦢 | [Tangram: Origami](https://wobqqq.github.io/tangram-origami/en/) |
+| 🐜 | [Connect Dots: Ant Trails](https://wobqqq.github.io/muravinye-tropy/en/) |

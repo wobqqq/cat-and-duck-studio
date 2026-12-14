@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('muravinye-tropy', 'game', {
+        'ru': ('Соедини Точки: Муравейник', 'Соедини гнёзда одного цвета подземными ходами: ходы не пересекаются, а вся земля должна быть прокопана, и по готовым ходам побегут муравьи своих семей. 200 уровней на 10 этажах муравейника, ровно одно решение у каждого, ход дня, свой растущий муравейник, бригадир Кузя с подсказками, без интернета.'),
+        'en': ('Connect Dots: Ant Trails', 'Link the nests of one colour with underground tunnels: tunnels never cross, every cell of soil is dug, and the ants of each family run along their tunnels. 200 levels on 10 floors of the anthill, exactly one solution each, a daily dig, an anthill of your own that grows, hints from Kuzya the foreman, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.anttrailsconnect.game', '#5B8C3A'),
     ('tangram-origami', 'game', {
         'ru': ('Танграм: Оригами', 'Танграм из треугольников: заполни силуэт журавлика, лисы или лягушки кусочками цветной бумаги, точно, без пустот, и он сложится в настоящую фигурку оригами для твоего бумажного сада. 200 уровней в десяти зонах сада, поворот, переворот и двусторонняя бумага, фигурка дня, журавлик Юки с подсказками, без интернета.'),
         'en': ('Tangram: Origami', 'A triangle tangram: fill the silhouette of a crane, a fox or a frog with pieces of coloured paper, exactly, no gaps, and it folds into real origami for your paper garden. 200 levels in ten garden areas, turning, flipping and two-sided paper, a daily figure, hints from Yuki the paper crane, plays offline.')},

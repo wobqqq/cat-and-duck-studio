@@ -66,3 +66,4 @@
 | 🍮 | [Jelly Jam: Block Escape](https://wobqqq.github.io/zheleynyy-zator/en/) |
 | 🧀 | [Mazes: Cheese Castle](https://wobqqq.github.io/syrnyj-labirint/en/) |
 | 🐝 | [Hexa Arrows: Honey Bees](https://wobqqq.github.io/pchelinye-soty/en/) |
+| 🧣 | [Color Gradient: Silk Road](https://wobqqq.github.io/shelkovyj-put/en/) |

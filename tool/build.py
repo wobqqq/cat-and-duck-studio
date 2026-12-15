@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('shelkovyj-put', 'game', {
+        'ru': ('Градиенты Цвета: Шёлковый Путь', 'Цветовая головоломка на Шёлковом пути: переставляй цветные лоскуты, пока платок не ляжет ровным переливом от заката к индиго. Собранный платок становится шёлком и ложится на тюки верблюжонка Финика. 240 уровней в 12 главах, фигурные и сотовые платки, караван дня, бескрайние дюны, свой караван-сарай и 60 красителей, без интернета.'),
+        'en': ('Color Gradient: Silk Road', 'A colour puzzle on the Silk Road: swap the colour tiles until the scarf flows smoothly from sunset to indigo. A finished scarf turns into silk and lands on the packs of Finik the camel calf. 240 levels in 12 chapters, shaped and hex scarves, a daily caravan, endless dunes, your own caravanserai and 60 dyes, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.huegradientsilk.game', '#B5273A'),
     ('pchelinye-soty', 'game', {
         'ru': ('Стрелки Соты: Пчёлы', 'Головоломка со стрелками на летней пасеке: в каждой ячейке сот сидит пчела и смотрит в свою сторону. Тапни, и если путь до края свободен, она вылетит к цветам; на пути соседка — ход пропал. 240 уровней на 12 медоносных полях, медовый день, Дикий луг, своя пасека и гербарий, без интернета.'),
         'en': ('Hexa Arrows: Honey Bees', 'An arrow puzzle on a summer apiary: a bee sits in every honeycomb cell, looking her own way. Tap, and if the way to the edge is clear she flies off to the flowers; a neighbour in the way costs the move. 240 levels across 12 honey meadows, a daily honeycomb, the Wild meadow, your own apiary and herbarium, plays offline.')},

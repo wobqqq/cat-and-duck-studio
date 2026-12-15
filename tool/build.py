@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('pchelinye-soty', 'game', {
+        'ru': ('Стрелки Соты: Пчёлы', 'Головоломка со стрелками на летней пасеке: в каждой ячейке сот сидит пчела и смотрит в свою сторону. Тапни, и если путь до края свободен, она вылетит к цветам; на пути соседка — ход пропал. 240 уровней на 12 медоносных полях, медовый день, Дикий луг, своя пасека и гербарий, без интернета.'),
+        'en': ('Hexa Arrows: Honey Bees', 'An arrow puzzle on a summer apiary: a bee sits in every honeycomb cell, looking her own way. Tap, and if the way to the edge is clear she flies off to the flowers; a neighbour in the way costs the move. 240 levels across 12 honey meadows, a daily honeycomb, the Wild meadow, your own apiary and herbarium, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.hexbeesarrows.game', '#F4A422'),
     ('syrnyj-labirint', 'game', {
         'ru': ('Лабиринты: Сырный Замок', 'Лабиринты, прорезанные в сырных головах: веди пальцем красную нить, и мышонок-рыцарь Сырник побежит по ней мимо сонных котов-сторожей к сырной зале. Мир живёт по тактам: мостики поднимаются, кольца башни поворачиваются. 240 уровней в 12 главах, квадратные, круглые и сотовые лабиринты, дозор дня, подземелья, свой замок, без интернета.'),
         'en': ('Mazes: Cheese Castle', 'Mazes cut into giant cheese wheels: draw a red thread with your finger and Sir Cheesy the mouse knight runs along it past sleepy guard cats to the cheese hall. The world moves in beats: bridges rise, tower rings turn. 240 levels in 12 chapters, square, round and honeycomb mazes, a daily patrol, dungeons, a castle of your own, plays offline.')},

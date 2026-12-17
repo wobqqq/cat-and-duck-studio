@@ -327,6 +327,7 @@ APPGALLERY = {
     'kalejdoskop': 'https://appgallery.huawei.com/app/C120260957',
     'chislovoj-krossvord': 'https://appgallery.huawei.com/app/C120261481',
     'pasyans-piramida': 'https://appgallery.huawei.com/app/C120259409',
+    'tajnye-pisma': 'https://appgallery.huawei.com/app/C120259755',
 }
 
 CATALOG = 'https://wobqqq.github.io/catalog/v1/'

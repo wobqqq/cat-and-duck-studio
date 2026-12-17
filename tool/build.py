@@ -320,6 +320,13 @@ APPGALLERY = {
     'slova-iz-bukv': 'https://appgallery.huawei.com/app/C120201339',
     'otkruti-bolt': 'https://appgallery.huawei.com/app/C120150531',
     'yashcherki-domoy': 'https://appgallery.huawei.com/app/C120164121',
+    'pary-chisel': 'https://appgallery.huawei.com/app/C120259135',
+    'siluety': 'https://appgallery.huawei.com/app/C120275805',
+    'teatr-skazok': 'https://appgallery.huawei.com/app/C120275545',
+    'matem-zagadki': 'https://appgallery.huawei.com/app/C120260189',
+    'kalejdoskop': 'https://appgallery.huawei.com/app/C120260957',
+    'chislovoj-krossvord': 'https://appgallery.huawei.com/app/C120261481',
+    'pasyans-piramida': 'https://appgallery.huawei.com/app/C120259409',
 }
 
 CATALOG = 'https://wobqqq.github.io/catalog/v1/'

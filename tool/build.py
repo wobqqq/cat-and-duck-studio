@@ -330,6 +330,7 @@ APPGALLERY = {
     'tajnye-pisma': 'https://appgallery.huawei.com/app/C120259755',
     'koralovye-linii': 'https://appgallery.huawei.com/app/C120261799',
     'pchelinye-soty': 'https://appgallery.huawei.com/app/C120295865',
+    'shelkovyj-put': 'https://appgallery.huawei.com/app/C120296113',
 }
 
 CATALOG = 'https://wobqqq.github.io/catalog/v1/'

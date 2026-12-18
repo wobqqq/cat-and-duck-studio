@@ -68,3 +68,4 @@
 | 🐝 | [Hexa Arrows: Honey Bees](https://wobqqq.github.io/pchelinye-soty/en/) |
 | 🧣 | [Color Gradient: Silk Road](https://wobqqq.github.io/shelkovyj-put/en/) |
 | 🐧 | [Balls vs Bricks: Ice Penguins](https://wobqqq.github.io/snezhki-ldinki/en/) |
+| 🛰️ | [Take Apart 3D: Space Junk](https://wobqqq.github.io/kosmicheskij-musor/en/) |

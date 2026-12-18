@@ -67,3 +67,4 @@
 | 🧀 | [Mazes: Cheese Castle](https://wobqqq.github.io/syrnyj-labirint/en/) |
 | 🐝 | [Hexa Arrows: Honey Bees](https://wobqqq.github.io/pchelinye-soty/en/) |
 | 🧣 | [Color Gradient: Silk Road](https://wobqqq.github.io/shelkovyj-put/en/) |
+| 🐧 | [Balls vs Bricks: Ice Penguins](https://wobqqq.github.io/snezhki-ldinki/en/) |

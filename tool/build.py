@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('snezhki-ldinki', 'game', {
+        'ru': ('Шарики и Кирпичи: Пингвины', 'Аркада со снежками: пингвин Пиня целится снежной пушкой, и залп из десятков снежков скачет по полю, раскалывая ледяные глыбы с цифрами. Спаси пингвинят, вмёрзших в лёд, пока льдина не сползла к воде. 240 ледяных рисунков в 12 главах, льдина дня, бесконечная Полярная ночь, своя колония и 60 пингвинят, без интернета.'),
+        'en': ('Balls vs Bricks: Ice Penguins', 'A snowball arcade: Pinya the penguin aims his snow cannon, and a volley of dozens of snowballs bounces across the field, cracking numbered blocks of ice. Rescue the penguin chicks frozen inside before the floe slides into the water. 240 ice pictures in 12 chapters, a daily floe, the endless Polar Night, your own colony and 60 chicks, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.iceballspenguins.game', '#16305C'),
     ('shelkovyj-put', 'game', {
         'ru': ('Градиенты Цвета: Шёлковый Путь', 'Цветовая головоломка на Шёлковом пути: переставляй цветные лоскуты, пока платок не ляжет ровным переливом от заката к индиго. Собранный платок становится шёлком и ложится на тюки верблюжонка Финика. 240 уровней в 12 главах, фигурные и сотовые платки, караван дня, бескрайние дюны, свой караван-сарай и 60 красителей, без интернета.'),
         'en': ('Color Gradient: Silk Road', 'A colour puzzle on the Silk Road: swap the colour tiles until the scarf flows smoothly from sunset to indigo. A finished scarf turns into silk and lands on the packs of Finik the camel calf. 240 levels in 12 chapters, shaped and hex scarves, a daily caravan, endless dunes, your own caravanserai and 60 dyes, plays offline.')},

@@ -331,6 +331,12 @@ APPGALLERY = {
     'koralovye-linii': 'https://appgallery.huawei.com/app/C120261799',
     'pchelinye-soty': 'https://appgallery.huawei.com/app/C120295865',
     'shelkovyj-put': 'https://appgallery.huawei.com/app/C120296113',
+    'albom-naklejek': 'https://appgallery.huawei.com/app/C120292715',
+    'tangram-origami': 'https://appgallery.huawei.com/app/C120292029',
+    'almaznaya-mozaika': 'https://appgallery.huawei.com/app/C120293695',
+    'zheleynyy-zator': 'https://appgallery.huawei.com/app/C120294043',
+    'muravinye-tropy': 'https://appgallery.huawei.com/app/C120294403',
+    'syrnyj-labirint': 'https://appgallery.huawei.com/app/C120294681',
 }
 
 CATALOG = 'https://wobqqq.github.io/catalog/v1/'

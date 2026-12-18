@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('kosmicheskij-musor', 'game', {
+        'ru': ('Разбери 3D: Космическая Свалка', '3D-головоломка на орбите: над Землёй висят спутники, ракеты и роботы из кубиков со стрелками. Крути фигуру, тапни кубик, и он улетит по стрелке в сачок робота Шуши, если путь свободен; на пути сосед — сгорит предохранитель. Загляни за спину и внутрь фигуры. 240 уровней, 200 моделей, вылазка дня, дальний рейс, своя станция и музей, без интернета.'),
+        'en': ('Take Apart 3D: Space Junk', 'A 3D puzzle in orbit: satellites, rockets and robots built of cubes with arrows hang over the Earth. Spin the model, tap a cube and it flies off along its arrow into the net of Shusha the robot if the way is clear; a neighbour in the way burns a fuse. Look behind and inside the model. 240 levels, 200 models, a daily run, the far run, your own station and museum, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.spacejunk3d.game', '#14213D'),
     ('snezhki-ldinki', 'game', {
         'ru': ('Шарики и Кирпичи: Пингвины', 'Аркада со снежками: пингвин Пиня целится снежной пушкой, и залп из десятков снежков скачет по полю, раскалывая ледяные глыбы с цифрами. Спаси пингвинят, вмёрзших в лёд, пока льдина не сползла к воде. 240 ледяных рисунков в 12 главах, льдина дня, бесконечная Полярная ночь, своя колония и 60 пингвинят, без интернета.'),
         'en': ('Balls vs Bricks: Ice Penguins', 'A snowball arcade: Pinya the penguin aims his snow cannon, and a volley of dozens of snowballs bounces across the field, cracking numbered blocks of ice. Rescue the penguin chicks frozen inside before the floe slides into the water. 240 ice pictures in 12 chapters, a daily floe, the endless Polar Night, your own colony and 60 chicks, plays offline.')},

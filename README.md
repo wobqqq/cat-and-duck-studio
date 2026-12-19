@@ -71,3 +71,4 @@
 | 🛰️ | [Take Apart 3D: Space Junk](https://wobqqq.github.io/kosmicheskij-musor/en/) |
 | 🪖 | [Tank Craft: Block War](https://wobqqq.github.io/tanki-kreposti/en/) |
 | 🎁 | [Cube Arrows: Gift Unwrap](https://wobqqq.github.io/podarochnyj-kub/en/) |
+| 🏮 | [Word Globe 3D: Lantern Planet](https://wobqqq.github.io/planeta-fonarej/en/) |

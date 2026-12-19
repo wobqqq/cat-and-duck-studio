@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('planeta-fonarej', 'game', {
+        'ru': ('Слова 3D: Планета Фонарей', 'Филворд на 3D-планете: маленькая ночная планета сложена из шестиугольных плиток с буквами. Веди пальцем по соседним буквам и находи слова, и на плитках зажигаются фонари и вырастают домики. Крути шар: длинные слова уходят за горизонт, а у некоторых есть ложный путь. 300 планет в 12 созвездиях, планета дня, Звездопад на время, словарь фонарщика и своя планетка, без интернета.'),
+        'en': ('Word Globe 3D: Lantern Planet', 'A word search on a 3D globe: a tiny night planet is made of hexagon tiles with letters. Trace adjacent letters to find the words, and the tiles light up with lanterns and little houses. Spin the globe: long words go over the horizon, and some have a false path. 300 planets in 12 constellations, a daily planet, timed Starfall, a lamplighter\'s dictionary and your own planet, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.wordglobe3d.lanternplanet', '#2A1F5C'),
     ('podarochnyj-kub', 'game', {
         'ru': ('Стрелки на Кубе: Подарки', 'Головоломка со стрелками на 3D-кубе: на лесную почту пришли посылки, перевязанные десятками лент. Крути коробку пальцем и тапни ленту, которой ничто не мешает: она побежит по стрелке через рёбра и улетит бантиком. 240 посылок в 12 отделах почты, посылка дня, Ночная сортировка, лесная деревня и 264 подарка, без интернета.'),
         'en': ('Cube Arrows: Gift Unwrap', 'An arrow puzzle on a 3D cube: parcels tied with dozens of ribbons have come to the forest post office. Spin the box with a finger and tap a ribbon nothing blocks: it runs along its arrow over the edges and flies off as a bow. 240 parcels in 12 post office rooms, a daily parcel, Night Sorting, a forest village and 264 gifts, plays offline.')},

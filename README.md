@@ -72,4 +72,5 @@
 | 🪖 | [Tank Craft: Block War](https://wobqqq.github.io/tanki-kreposti/en/) |
 | 🎁 | [Cube Arrows: Gift Unwrap](https://wobqqq.github.io/podarochnyj-kub/en/) |
 | 🪅 | [Cube Pop 3D: Pinata Party](https://wobqqq.github.io/pinyaty-3d/en/) |
+| 🏝️ | [3D Color by Number: Islands](https://wobqqq.github.io/ostrova-3d/en/) |
 | 🏮 | [Word Globe 3D: Lantern Planet](https://wobqqq.github.io/planeta-fonarej/en/) |

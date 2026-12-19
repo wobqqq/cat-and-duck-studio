@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('tanki-kreposti', 'game', {
+        'ru': ('Танки Крафт: Война Блоков', 'Танковая разрушалка в кубическом мире: веди пальцем, поднимай ствол и стреляй по крепостям из блоков. Выбей опору, и башня рухнет на спрятанные пушки Жестяной армии. 23 настоящих танка, 250 боёв в 10 землях, боссы, бой дня, полигон и бонус-зомби, без интернета.'),
+        'en': ('Tank Craft: Block War', 'A tank destruction game in a blocky world: drag to aim, raise the barrel and shell fortresses built of blocks. Knock out a support and the tower crashes onto the Tin Army\'s hidden guns. 23 real tanks, 250 battles in 10 lands, bosses, a daily battle, a range and bonus zombies, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.tankblast.cubefortress', '#3E5A2A'),
     ('kosmicheskij-musor', 'game', {
         'ru': ('Разбери 3D: Космическая Свалка', '3D-головоломка на орбите: над Землёй висят спутники, ракеты и роботы из кубиков со стрелками. Крути фигуру, тапни кубик, и он улетит по стрелке в сачок робота Шуши, если путь свободен; на пути сосед — сгорит предохранитель. Загляни за спину и внутрь фигуры. 240 уровней, 200 моделей, вылазка дня, дальний рейс, своя станция и музей, без интернета.'),
         'en': ('Take Apart 3D: Space Junk', 'A 3D puzzle in orbit: satellites, rockets and robots built of cubes with arrows hang over the Earth. Spin the model, tap a cube and it flies off along its arrow into the net of Shusha the robot if the way is clear; a neighbour in the way burns a fuse. Look behind and inside the model. 240 levels, 200 models, a daily run, the far run, your own station and museum, plays offline.')},

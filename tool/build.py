@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('ezhik-v-listyah', 'game', {
+        'ru': ('Катись Шарик: Ёжик в Листьях', 'Лабиринт-головоломка в осеннем лесу: свайпни, и ёжик Фыр, свернувшись клубком, катится до первой коряги, насаживая листья на колючки, а за ним остаётся зелёный мох. Остановиться посреди дороги нельзя: найди порядок, при котором пройден каждый тупик, и уложись в наименьшее число перекатов. 240 полян в 12 главах, поляна дня, бесконечная Лесная тропа, нора Фыра и 48 лесных друзей, без интернета.'),
+        'en': ('Roll the Ball: Leafy Hedgehog', 'A maze puzzle in an autumn forest: swipe and Fyr the hedgehog curls up and rolls to the next snag, spearing leaves on his spines and leaving green moss behind. You cannot stop halfway: find the order that reaches every dead end in the fewest rolls. 240 glades in 12 chapters, a daily glade, the endless Forest Trail, Fyr\'s burrow and 48 forest friends, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.rollhedgehog.leafmaze', '#C8622A'),
     ('planeta-fonarej', 'game', {
         'ru': ('Слова 3D: Планета Фонарей', 'Филворд на 3D-планете: маленькая ночная планета сложена из шестиугольных плиток с буквами. Веди пальцем по соседним буквам и находи слова, и на плитках зажигаются фонари и вырастают домики. Крути шар: длинные слова уходят за горизонт, а у некоторых есть ложный путь. 300 планет в 12 созвездиях, планета дня, Звездопад на время, словарь фонарщика и своя планетка, без интернета.'),
         'en': ('Word Globe 3D: Lantern Planet', 'A word search on a 3D globe: a tiny night planet is made of hexagon tiles with letters. Trace adjacent letters to find the words, and the tiles light up with lanterns and little houses. Spin the globe: long words go over the horizon, and some have a false path. 300 planets in 12 constellations, a daily planet, timed Starfall, a lamplighter\'s dictionary and your own planet, plays offline.')},

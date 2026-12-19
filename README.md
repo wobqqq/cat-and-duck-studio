@@ -69,3 +69,4 @@
 | 🧣 | [Color Gradient: Silk Road](https://wobqqq.github.io/shelkovyj-put/en/) |
 | 🐧 | [Balls vs Bricks: Ice Penguins](https://wobqqq.github.io/snezhki-ldinki/en/) |
 | 🛰️ | [Take Apart 3D: Space Junk](https://wobqqq.github.io/kosmicheskij-musor/en/) |
+| 🪖 | [Tank Craft: Block War](https://wobqqq.github.io/tanki-kreposti/en/) |

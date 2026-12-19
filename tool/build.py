@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('pinyaty-3d', 'game', {
+        'ru': ('Взрыв Кубиков 3D: Пиньяты', '3D-головоломка на празднике: на площади висят огромные пиньяты из бумажных кубиков. Ставь на прилавок хлопушки нужного цвета, они палят конфетти и лопают свои кубики, а ты крути пиньяту, подставляя нужный бок, пока прилавок не забился. Лопни последний кубик, и выпадет сюрприз. 200 пиньят в 10 главах, пиньята дня, бесконечная Фиеста, 200 сюрпризов и праздничный городок, без интернета.'),
+        'en': ('Cube Pop 3D: Pinata Party', 'A festive 3D puzzle: giant pinatas made of paper cubes hang over the square. Put poppers of the right color on the counter, they fire confetti and pop their cubes, and you spin the pinata to show them the right side before the counter fills up. Pop the last cube and a surprise falls out. 200 pinatas in 10 chapters, a daily pinata, the endless Fiesta, 200 surprises and a festive town, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.cubepop3d.pinataparty', '#A81E4E'),
     ('podarochnyj-kub', 'game', {
         'ru': ('Стрелки на Кубе: Подарки', 'Головоломка со стрелками на 3D-кубе: на лесную почту пришли посылки, перевязанные десятками лент. Крути коробку пальцем и тапни ленту, которой ничто не мешает: она побежит по стрелке через рёбра и улетит бантиком. 240 посылок в 12 отделах почты, посылка дня, Ночная сортировка, лесная деревня и 264 подарка, без интернета.'),
         'en': ('Cube Arrows: Gift Unwrap', 'An arrow puzzle on a 3D cube: parcels tied with dozens of ribbons have come to the forest post office. Spin the box with a finger and tap a ribbon nothing blocks: it runs along its arrow over the edges and flies off as a bow. 240 parcels in 12 post office rooms, a daily parcel, Night Sorting, a forest village and 264 gifts, plays offline.')},

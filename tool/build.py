@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('planeta-fonarej', 'game', {
+        'ru': ('Слова 3D: Планета Фонарей', 'Филворд на 3D-планете: маленькая ночная планета сложена из шестиугольных плиток с буквами. Веди пальцем по соседним буквам и находи слова, и на плитках зажигаются фонари и вырастают домики. Крути шар: длинные слова уходят за горизонт, а у некоторых есть ложный путь. 300 планет в 12 созвездиях, планета дня, Звездопад на время, словарь фонарщика и своя планетка, без интернета.'),
+        'en': ('Word Globe 3D: Lantern Planet', 'A word search on a 3D globe: a tiny night planet is made of hexagon tiles with letters. Trace adjacent letters to find the words, and the tiles light up with lanterns and little houses. Spin the globe: long words go over the horizon, and some have a false path. 300 planets in 12 constellations, a daily planet, timed Starfall, a lamplighter\'s dictionary and your own planet, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.wordglobe3d.lanternplanet', '#2A1F5C'),
     ('pinyaty-3d', 'game', {
         'ru': ('Взрыв Кубиков 3D: Пиньяты', '3D-головоломка на празднике: на площади висят огромные пиньяты из бумажных кубиков. Ставь на прилавок хлопушки нужного цвета, они палят конфетти и лопают свои кубики, а ты крути пиньяту, подставляя нужный бок, пока прилавок не забился. Лопни последний кубик, и выпадет сюрприз. 200 пиньят в 10 главах, пиньята дня, бесконечная Фиеста, 200 сюрпризов и праздничный городок, без интернета.'),
         'en': ('Cube Pop 3D: Pinata Party', 'A festive 3D puzzle: giant pinatas made of paper cubes hang over the square. Put poppers of the right color on the counter, they fire confetti and pop their cubes, and you spin the pinata to show them the right side before the counter fills up. Pop the last cube and a surprise falls out. 200 pinatas in 10 chapters, a daily pinata, the endless Fiesta, 200 surprises and a festive town, plays offline.')},

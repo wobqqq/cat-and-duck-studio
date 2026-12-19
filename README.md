@@ -70,3 +70,4 @@
 | 🐧 | [Balls vs Bricks: Ice Penguins](https://wobqqq.github.io/snezhki-ldinki/en/) |
 | 🛰️ | [Take Apart 3D: Space Junk](https://wobqqq.github.io/kosmicheskij-musor/en/) |
 | 🪖 | [Tank Craft: Block War](https://wobqqq.github.io/tanki-kreposti/en/) |
+| 🎁 | [Cube Arrows: Gift Unwrap](https://wobqqq.github.io/podarochnyj-kub/en/) |

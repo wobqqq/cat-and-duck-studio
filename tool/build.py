@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('podarochnyj-kub', 'game', {
+        'ru': ('Стрелки на Кубе: Подарки', 'Головоломка со стрелками на 3D-кубе: на лесную почту пришли посылки, перевязанные десятками лент. Крути коробку пальцем и тапни ленту, которой ничто не мешает: она побежит по стрелке через рёбра и улетит бантиком. 240 посылок в 12 отделах почты, посылка дня, Ночная сортировка, лесная деревня и 264 подарка, без интернета.'),
+        'en': ('Cube Arrows: Gift Unwrap', 'An arrow puzzle on a 3D cube: parcels tied with dozens of ribbons have come to the forest post office. Spin the box with a finger and tap a ribbon nothing blocks: it runs along its arrow over the edges and flies off as a bow. 240 parcels in 12 post office rooms, a daily parcel, Night Sorting, a forest village and 264 gifts, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.unwrapcubegifts.game', '#B5481A'),
     ('tanki-kreposti', 'game', {
         'ru': ('Танки Крафт: Война Блоков', 'Танковая разрушалка в кубическом мире: веди пальцем, поднимай ствол и стреляй по крепостям из блоков. Выбей опору, и башня рухнет на спрятанные пушки Жестяной армии. 23 настоящих танка, 250 боёв в 10 землях, боссы, бой дня, полигон и бонус-зомби, без интернета.'),
         'en': ('Tank Craft: Block War', 'A tank destruction game in a blocky world: drag to aim, raise the barrel and shell fortresses built of blocks. Knock out a support and the tower crashes onto the Tin Army\'s hidden guns. 23 real tanks, 250 battles in 10 lands, bosses, a daily battle, a range and bonus zombies, plays offline.')},

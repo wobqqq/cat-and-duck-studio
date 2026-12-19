@@ -71,3 +71,4 @@
 | 🛰️ | [Take Apart 3D: Space Junk](https://wobqqq.github.io/kosmicheskij-musor/en/) |
 | 🪖 | [Tank Craft: Block War](https://wobqqq.github.io/tanki-kreposti/en/) |
 | 🎁 | [Cube Arrows: Gift Unwrap](https://wobqqq.github.io/podarochnyj-kub/en/) |
+| 🪅 | [Cube Pop 3D: Pinata Party](https://wobqqq.github.io/pinyaty-3d/en/) |

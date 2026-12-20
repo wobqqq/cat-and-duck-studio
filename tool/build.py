@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('krestiki-noliki-3d', 'game', {
+        'ru': ('Крестики-Нолики 3D: Неон', 'Крестики-нолики в 3D на неоновой арене: ставь нолики на клетки куба, цилиндра, бублика или глобуса, крути фигуру и собирай линию раньше соперника-голограммы. Линии огибают рёбра и замыкаются в кольцо, и лазер бежит по кругу через всю фигуру. Десять видов фигур до мегакуба 10×10×10 и ленты Мёбиуса, 300 уровней в 12 главах с боссами, игра вдвоём на одном телефоне, задачи «Выиграй за N ходов», рейтинг лиги и задача дня, без интернета.'),
+        'en': ('Tic Tac Toe 3D: Neon Glow', 'Tic tac toe in 3D in a neon arena: place noughts on a cube, a cylinder, a donut or a globe, spin the shape and complete a line before your hologram rival does. Lines wrap over edges and close into rings, and a laser races all the way round the shape. Ten kinds of shapes up to a 10×10×10 megacube and a Möbius strip, 300 levels in 12 chapters with bosses, two players on one phone, "win in N" puzzles, a League rating and a daily puzzle, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.tictactoe3d.neonglow', '#1A0F3D'),
     ('ezhik-v-listyah', 'game', {
         'ru': ('Катись Шарик: Ёжик в Листьях', 'Лабиринт-головоломка в осеннем лесу: свайпни, и ёжик Фыр, свернувшись клубком, катится до первой коряги, насаживая листья на колючки, а за ним остаётся зелёный мох. Остановиться посреди дороги нельзя: найди порядок, при котором пройден каждый тупик, и уложись в наименьшее число перекатов. 240 полян в 12 главах, поляна дня, бесконечная Лесная тропа, нора Фыра и 48 лесных друзей, без интернета.'),
         'en': ('Roll the Ball: Leafy Hedgehog', 'A maze puzzle in an autumn forest: swipe and Fyr the hedgehog curls up and rolls to the next snag, spearing leaves on his spines and leaving green moss behind. You cannot stop halfway: find the order that reaches every dead end in the fewest rolls. 240 glades in 12 chapters, a daily glade, the endless Forest Trail, Fyr\'s burrow and 48 forest friends, plays offline.')},

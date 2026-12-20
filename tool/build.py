@@ -33,7 +33,7 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 
 GAMES = [
     ('krestiki-noliki-3d', 'game', {
-        'ru': ('Крестики-Нолики 3D: Неон', 'Крестики-нолики в 3D на неоновой арене: ставь нолики на клетки куба, цилиндра, бублика или глобуса, крути фигуру и собирай линию раньше соперника-голограммы. Линии огибают рёбра и замыкаются в кольцо, и лазер бежит по кругу через всю фигуру. Десять видов фигур до мегакуба 10×10×10 и ленты Мёбиуса, 300 уровней в 12 главах с боссами, игра вдвоём на одном телефоне, задачи «Выиграй за N ходов», рейтинг лиги и задача дня, без интернета.'),
+        'ru': ('Крестики Нолики 3D: Неон', 'Крестики-нолики в 3D на неоновой арене: ставь нолики на клетки куба, цилиндра, бублика или глобуса, крути фигуру и собирай линию раньше соперника-голограммы. Линии огибают рёбра и замыкаются в кольцо, и лазер бежит по кругу через всю фигуру. Десять видов фигур до мегакуба 10×10×10 и ленты Мёбиуса, 300 уровней в 12 главах с боссами, игра вдвоём на одном телефоне, задачи «Выиграй за N ходов», рейтинг лиги и задача дня, без интернета.'),
         'en': ('Tic Tac Toe 3D: Neon Glow', 'Tic tac toe in 3D in a neon arena: place noughts on a cube, a cylinder, a donut or a globe, spin the shape and complete a line before your hologram rival does. Lines wrap over edges and close into rings, and a laser races all the way round the shape. Ten kinds of shapes up to a 10×10×10 megacube and a Möbius strip, 300 levels in 12 chapters with bosses, two players on one phone, "win in N" puzzles, a League rating and a daily puzzle, plays offline.')},
      'https://www.rustore.ru/catalog/app/com.tictactoe3d.neonglow', '#1A0F3D'),
     ('ezhik-v-listyah', 'game', {

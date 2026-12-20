@@ -76,3 +76,4 @@
 | 🏮 | [Word Globe 3D: Lantern Planet](https://wobqqq.github.io/planeta-fonarej/en/) |
 | 🦔 | [Roll the Ball: Leafy Hedgehog](https://wobqqq.github.io/ezhik-v-listyah/en/) |
 | ⭕ | [Tic Tac Toe 3D: Neon Glow](https://wobqqq.github.io/krestiki-noliki-3d/en/) |
+| 🦒 | [Word Savanna 3D: Crossword](https://wobqqq.github.io/slova-savanna/en/) |

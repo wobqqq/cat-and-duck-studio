@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('krossvordy-elektrichka', 'game', {
+        'ru': ('Кроссворды 3D: Электричка', 'Классический кроссворд на 3D-шаре из старой газеты: крути шар, читай вопросы по номерам и вписывай ответы карандашом, а слова бегут кольцами вокруг шара. За окном электрички плывут пейзажи, рядом дремлет Аркадий Палыч. 300 выпусков на 12 маршрутах, вопросы для взрослых, газета дня, перегон на время, счастливые билеты, значки и дача Палыча, без интернета.'),
+        'en': ('Crossword 3D: Retro Train', 'A classic crossword on a 3D globe of old newspaper: spin it, read the numbered clues and pencil in the answers as words run in rings around the globe. Landscapes drift past the commuter-train window while Arkady Palych dozes beside you. 300 issues on 12 lines, clues for grown-ups, a daily paper, a timed run, lucky tickets, pins and Palych\'s dacha, plays offline. The puzzles are in Russian.')},
+     'https://www.rustore.ru/catalog/app/com.crossword3d.elektrichka', '#178A6A'),
     ('slova-savanna', 'game', {
         'ru': ('Слова из Букв 3D: Саванна', 'Слова из букв в 3D: веди пальцем по бусинам на плетёной тарелке, и найденное слово улетит в объёмный кроссворд из деревянных кубиков акации. Крути кроссворд, заглядывай вглубь, а лишние слова собирай в калебас. 300 уровней в 12 главах, стадо из 60 фигурок зверей, Книга саванны, Сафари на время и Слово дня, без интернета.'),
         'en': ('Word Savanna 3D: Crossword', 'Words from letters in 3D: swipe across the beads of a woven plate and each word you find flies into a 3D crossword of wooden acacia cubes. Spin the crossword, look into its depth and keep extra words in the calabash. 300 levels in 12 chapters, a herd of 60 animal figures, the Savanna Book, a timed Safari and a word of the day, plays offline.')},

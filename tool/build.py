@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('ritm-pryzhok', 'game', {
+        'ru': ('Ритм Прыжок: Барабан Бум', 'Ритм-платформер одним пальцем: барабан Бум в наушниках бежит по Музыкальной стране — по клавишам рояля, струнам арфы и трубам органа. Тапни, чтобы прыгнуть, держи, чтобы лететь: каждое препятствие стоит точно на бит своей музыки. На порталах Бум становится трубой-ракетой, пластинкой, бубном, смычком и тарелкой. 120 уровней в 12 мирах, бесконечный бит, трек дня, гримёрка с 12 барабанами и 60 карточек, без интернета.'),
+        'en': ('Rhythm Dash: Drum Cube', 'A one-finger rhythm platformer: Boom the drum, in his headphones, runs across Music Land over piano keys, harp strings and organ pipes. Tap to jump, hold to fly: every obstacle sits right on the beat of its own music. Portals turn Boom into a trumpet rocket, a record, a tambourine, a bow and a cymbal. 120 levels in 12 worlds, an endless beat, a daily track, a dressing room of 12 drums and 60 cards, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.rhythmdash.drumcube', '#E0322B'),
     ('cvetochnaya-dolina', 'game', {
         'ru': ('Заливка 3D: Цветочная Долина', 'Головоломка-заливка на цветочной грядке: свайпни, и божья коровка Пятнышко ползёт по голой земле, оставляя полоску ростков. Замкни петлю, и всё внутри вырастает объёмными кустами цветов, складываясь в картину. Запирай гусениц, жуков и ос в загоны, пока они не перешли тебе дорогу. 240 картин в 12 главах, клумба дня, бесконечный луг, своя долина и 36 друзей, без интернета.'),
         'en': ('Fill It 3D: Flower Valley', 'A fill puzzle on a flower bed: swipe and Spotty the ladybug crawls over bare soil, leaving a line of sprouts. Close a loop and everything inside grows into 3D flower bushes that form a picture. Pen in caterpillars, beetles and wasps before they cross your path. 240 pictures in 12 chapters, a daily flower bed, an endless meadow, your own valley and 36 friends, plays offline.')},

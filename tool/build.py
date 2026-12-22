@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('cvetochnaya-dolina', 'game', {
+        'ru': ('Заливка 3D: Цветочная Долина', 'Головоломка-заливка на цветочной грядке: свайпни, и божья коровка Пятнышко ползёт по голой земле, оставляя полоску ростков. Замкни петлю, и всё внутри вырастает объёмными кустами цветов, складываясь в картину. Запирай гусениц, жуков и ос в загоны, пока они не перешли тебе дорогу. 240 картин в 12 главах, клумба дня, бесконечный луг, своя долина и 36 друзей, без интернета.'),
+        'en': ('Fill It 3D: Flower Valley', 'A fill puzzle on a flower bed: swipe and Spotty the ladybug crawls over bare soil, leaving a line of sprouts. Close a loop and everything inside grows into 3D flower bushes that form a picture. Pen in caterpillars, beetles and wasps before they cross your path. 240 pictures in 12 chapters, a daily flower bed, an endless meadow, your own valley and 36 friends, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.fillit3d.flowervalley', '#43A047'),
     ('krossvordy-elektrichka', 'game', {
         'ru': ('Кроссворды 3D: Электричка', 'Классический кроссворд на 3D-шаре из старой газеты: крути шар, читай вопросы по номерам и вписывай ответы карандашом, а слова бегут кольцами вокруг шара. За окном электрички плывут пейзажи, рядом дремлет Аркадий Палыч. 300 выпусков на 12 маршрутах, вопросы для взрослых, газета дня, перегон на время, счастливые билеты, значки и дача Палыча, без интернета.'),
         'en': ('Crossword 3D: Retro Train', 'A classic crossword on a 3D globe of old newspaper: spin it, read the numbered clues and pencil in the answers as words run in rings around the globe. Landscapes drift past the commuter-train window while Arkady Palych dozes beside you. 300 issues on 12 lines, clues for grown-ups, a daily paper, a timed run, lucky tickets, pins and Palych\'s dacha, plays offline. The puzzles are in Russian.')},

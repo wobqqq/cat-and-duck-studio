@@ -334,6 +334,7 @@ GAMES = [
 # the rest fall back to the package link until they are published.
 APPGALLERY = {
     'ostrova-3d': 'https://appgallery.huawei.com/app/C120370537',
+    'snezhki-ldinki': 'https://appgallery.huawei.com/app/C120348211',
     'kurer-rush': 'https://appgallery.huawei.com/app/C120050699',
     'pikselnye-valkirii': 'https://appgallery.huawei.com/app/C120051401',
     'kult': 'https://appgallery.huawei.com/app/C120052145',

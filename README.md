@@ -81,3 +81,4 @@
 | 🚃 | [Crossword 3D: Retro Train](https://wobqqq.github.io/krossvordy-elektrichka/en/) |
 | 🌷 | [Fill It 3D: Flower Valley](https://wobqqq.github.io/cvetochnaya-dolina/en/) |
 | 🥁 | [Rhythm Dash: Drum Cube](https://wobqqq.github.io/ritm-pryzhok/en/) |
+| 🎖️ | [Tank Match 3: WW2 Battles](https://wobqqq.github.io/tanki-tri-v-ryad/en/) |

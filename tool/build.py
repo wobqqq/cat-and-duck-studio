@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('robozveri-3d', 'game', {
+        'ru': ('Открути Болт 3D: Робозвери', 'Головоломка с винтами в настоящем 3D: крути робозверя пальцем, откручивай цветные винты по кассетам и узнай, что у него внутри. Панели качаются на последнем винте и падают, а вылеченный зверь собирается обратно и уходит жить на остров-зоопарк. 240 пациентов от щенка до дракона, 120 смешных находок, «Скорая» и пациент дня. Без интернета.'),
+        'en': ('Screw Puzzle 3D: Robo Zoo', 'A screw puzzle in real 3D: turn a robot animal with your finger, sort its coloured screws into cases and find out what is inside. Panels swing on their last screw and fall off, and the cured animal puts itself back together and moves to an island zoo. 240 patients from a puppy to a dragon, 120 funny finds, an Ambulance mode and a patient of the day. No internet needed.')},
+     'https://www.rustore.ru/catalog/app/com.screw3d.robozoo', '#19B5B0'),
     ('tanki-tri-v-ryad', 'game', {
         'ru': ('Танки Три в Ряд: Битвы ВОВ', 'Танковые бои «три в ряд»: ты и соперница ходите на одном поле, танковые фишки заряжают твой отряд из четырёх машин, а снаряды в ряд сразу дают выстрел. Четыре в ряд — лишний ход, пять — ящик со снарядами или авианалёт. 300 боёв в исторических сражениях за СССР или США, 64 машины, 100 разных танков-фишек, ангар с поворотной платформой, модули, экипаж и камуфляж, без интернета.'),
         'en': ('Tank Match 3: WW2 Battles', 'Match-3 tank battles: you and your rival move on one board, tank tiles charge your squad of four, and shells in a row fire at once. Four in a row give an extra turn, five make a shell crate or an air raid. 300 battles in historic operations for the USSR or the USA, 64 vehicles, 100 different tank tiles, a hangar with a turning platform, modules, crew and camouflage, plays offline.')},

@@ -82,3 +82,4 @@
 | 🌷 | [Fill It 3D: Flower Valley](https://wobqqq.github.io/cvetochnaya-dolina/en/) |
 | 🥁 | [Rhythm Dash: Drum Cube](https://wobqqq.github.io/ritm-pryzhok/en/) |
 | 🎖️ | [Tank Match 3: WW2 Battles](https://wobqqq.github.io/tanki-tri-v-ryad/en/) |
+| 🐘 | [Screw Puzzle 3D: Robo Zoo](https://wobqqq.github.io/robozveri-3d/en/) |

@@ -253,8 +253,8 @@ GAMES = [
         'en': ('Weather Dress Up', 'A dress-up puzzle: look out of the window and dress the hero for the weather so they stay warm, dry and not too hot. 200 levels, 20 cities from −40 to +38, 76 items in 15 layers and 9 neighbours.')},
      'https://www.rustore.ru/catalog/app/com.weatherdressup.game', '#c0603a'),
     ('zatyazhnoy-pryzhok', 'game', {
-        'ru': ('Затяжной прыжок', 'Реалистичный затяжной прыжок: кольца, девять трюков и групповые прыжки, 300 прыжков над 10 зонами — от летнего луга до стратосферы.'),
-        'en': ('Skydive Hero', 'A realistic freefall: rings, nine tricks and jumps with friends, 300 jumps over 10 drop zones, from a summer meadow to the stratosphere.')},
+        'ru': ('Затяжной прыжок', 'Затяжной прыжок с объёмным парашютистом: кольца, четырнадцать трюков, круги из друзей и мягкая посадка в цель. 300 прыжков над 30 местами, днём и ночью.'),
+        'en': ('Skydive Hero', 'A freefall with a skydiver in full 3D: rings, fourteen tricks, circles of friends and a soft landing on target. 300 jumps over 30 places, by day and night.')},
      'https://www.rustore.ru/catalog/app/com.skydivehero.game', '#38c6f4'),
     ('tihaya-ohota', 'game', {
         'ru': ('Тихая Охота', 'Уютная грибная головоломка: собирай настоящие грибы лесов России и Беларуси в корзину и не перепутай с ядовитыми двойниками. 300 полян, 150 видов и справочник грибника.'),

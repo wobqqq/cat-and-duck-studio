@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('tanki-tri-v-ryad', 'game', {
+        'ru': ('Танки Три в Ряд: Битвы ВОВ', 'Танковые бои «три в ряд»: ты и соперница ходите на одном поле, танковые фишки заряжают твой отряд из четырёх машин, а снаряды в ряд сразу дают выстрел. Четыре в ряд — лишний ход, пять — ящик со снарядами или авианалёт. 300 боёв в исторических сражениях за СССР или США, 64 машины, 100 разных танков-фишек, ангар с поворотной платформой, модули, экипаж и камуфляж, без интернета.'),
+        'en': ('Tank Match 3: WW2 Battles', 'Match-3 tank battles: you and your rival move on one board, tank tiles charge your squad of four, and shells in a row fire at once. Four in a row give an extra turn, five make a shell crate or an air raid. 300 battles in historic operations for the USSR or the USA, 64 vehicles, 100 different tank tiles, a hangar with a turning platform, modules, crew and camouflage, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.tankmatch3.ww2', '#5B7A2E'),
     ('ritm-pryzhok', 'game', {
         'ru': ('Ритм Прыжок: Барабан Бум', 'Ритм-платформер одним пальцем: барабан Бум в наушниках бежит по Музыкальной стране — по клавишам рояля, струнам арфы и трубам органа. Тапни, чтобы прыгнуть, держи, чтобы лететь: каждое препятствие стоит точно на бит своей музыки. На порталах Бум становится трубой-ракетой, пластинкой, бубном, смычком и тарелкой. 120 уровней в 12 мирах, бесконечный бит, трек дня, гримёрка с 12 барабанами и 60 карточек, без интернета.'),
         'en': ('Rhythm Dash: Drum Cube', 'A one-finger rhythm platformer: Boom the drum, in his headphones, runs across Music Land over piano keys, harp strings and organ pipes. Tap to jump, hold to fly: every obstacle sits right on the beat of its own music. Portals turn Boom into a trumpet rocket, a record, a tambourine, a bow and a cymbal. 120 levels in 12 worlds, an endless beat, a daily track, a dressing room of 12 drums and 60 cards, plays offline.')},

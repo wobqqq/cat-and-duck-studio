@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('anime-pazly-3d', 'game', {
+        'ru': ('Аниме Пазлы 3D: Куб Сакуры', 'Пазл, который можно покрутить в пальцах: одна аниме-сцена обходит куб со всех сторон, спереди героиня, сзади тот, кого она ждёт, а сверху небо в лепестках. Тащи кусочки на грани, заполняй полку светящимися кубами и собирай карточки героев. 50 сцен в пяти томах, башни, домики и фонари, ночные грани, куб дня и свободный стол, без интернета.'),
+        'en': ('Anime Jigsaw 3D: Sakura Cube', 'A jigsaw you can spin in your fingers: one anime scene runs all the way round a cube, the heroine in front, the one she waits for behind and a sky of petals on top. Drag pieces onto the sides, fill a shelf with glowing cubes and collect hero cards. 50 scenes in five volumes, towers, little houses and lanterns, night sides, a cube of the day and a free table, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.animejigsaw3d.sakuracube', '#D9367B'),
     ('skanvordy-detektiv', 'game', {
         'ru': ('Сканворды 3D: Детектив', 'Сканворд на гранях латунного куба-сейфа: поворачивайте его пальцем, слова бегут по кругу и переходят через рёбра, а буквы в кружках складываются в код. Открытый сейф даёт улику, улики называют вора. 12 дел сыщицы Варвары Крутовой и бассета Протокола, 300 сейфов, кабинет, музей диковин и сейф дня. Без интернета.'),
         'en': ('Crossword Cube 3D: Detective', 'A Russian arrow crossword on the faces of a brass cube safe: turn it with your finger, words run right round it and over its edges, and the ringed letters make the code. Every open safe gives a clue, and the clues name the thief. 12 cases, 300 safes, an office to furnish, a museum of curiosities and a safe of the day. The puzzles are in Russian. Plays offline.')},

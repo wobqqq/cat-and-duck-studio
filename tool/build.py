@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('skanvordy-detektiv', 'game', {
+        'ru': ('Сканворды 3D: Детектив', 'Сканворд на гранях латунного куба-сейфа: поворачивайте его пальцем, слова бегут по кругу и переходят через рёбра, а буквы в кружках складываются в код. Открытый сейф даёт улику, улики называют вора. 12 дел сыщицы Варвары Крутовой и бассета Протокола, 300 сейфов, кабинет, музей диковин и сейф дня. Без интернета.'),
+        'en': ('Crossword Cube 3D: Detective', 'A Russian arrow crossword on the faces of a brass cube safe: turn it with your finger, words run right round it and over its edges, and the ringed letters make the code. Every open safe gives a clue, and the clues name the thief. 12 cases, 300 safes, an office to furnish, a museum of curiosities and a safe of the day. The puzzles are in Russian. Plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.scanword3d.detective', '#6B4A94'),
     ('robozveri-3d', 'game', {
         'ru': ('Открути Болт 3D: Робозвери', 'Головоломка с винтами в настоящем 3D: крути робозверя пальцем, откручивай цветные винты по кассетам и узнай, что у него внутри. Панели качаются на последнем винте и падают, а вылеченный зверь собирается обратно и уходит жить на остров-зоопарк. 240 пациентов от щенка до дракона, 120 смешных находок, «Скорая» и пациент дня. Без интернета.'),
         'en': ('Screw Puzzle 3D: Robo Zoo', 'A screw puzzle in real 3D: turn a robot animal with your finger, sort its coloured screws into cases and find out what is inside. Panels swing on their last screw and fall off, and the cured animal puts itself back together and moves to an island zoo. 240 patients from a puppy to a dragon, 120 funny finds, an Ambulance mode and a patient of the day. No internet needed.')},

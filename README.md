@@ -85,3 +85,4 @@
 | 🐘 | [Screw Puzzle 3D: Robo Zoo](https://wobqqq.github.io/robozveri-3d/en/) |
 | 🕵️ | [Crossword Cube 3D: Detective](https://wobqqq.github.io/skanvordy-detektiv/en/) |
 | 🌸 | [Anime Jigsaw 3D: Sakura Cube](https://wobqqq.github.io/anime-pazly-3d/en/) |
+| 🎂 | [Word Cakes 3D: Crossword](https://wobqqq.github.io/slova-torty/en/) |

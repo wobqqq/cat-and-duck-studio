@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('slova-torty', 'game', {
+        'ru': ('Слова из Букв 3D: Торты', 'Кроссворд, который хочется съесть: веди пальцем по шоколадным буквам на блюдце, и слово ложится на 3D-торт прямо в крем. Крути торт, ищи слова на другой стороне и заполняй ярус за ярусом. 300 уровней и 300 разных тортов, 12 берегов молочной реки с новыми правилами, пеликан Батон, «Торт до небес», торт дня и свой торт. Проиграть нельзя, играть можно без интернета.'),
+        'en': ('Word Cakes 3D: Crossword', 'A crossword you want to eat: swipe the chocolate letters on the saucer and the word lands on a 3D cake, right in the cream. Spin the cake, find the words on the far side and fill it tier by tier. 300 levels and 300 different cakes, 12 shores of the Milk River with new rules, Baton the pelican, Cake to the Sky, a cake of the day and a cake of your own. You cannot lose, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.wordcakes3d.game', '#B3202F'),
     ('anime-pazly-3d', 'game', {
         'ru': ('Аниме Пазлы 3D: Куб Сакуры', 'Пазл, который можно покрутить в пальцах: одна аниме-сцена обходит куб со всех сторон, спереди героиня, сзади тот, кого она ждёт, а сверху небо в лепестках. Тащи кусочки на грани, заполняй полку светящимися кубами и собирай карточки героев. 50 сцен в пяти томах, башни, домики и фонари, ночные грани, куб дня и свободный стол, без интернета.'),
         'en': ('Anime Jigsaw 3D: Sakura Cube', 'A jigsaw you can spin in your fingers: one anime scene runs all the way round a cube, the heroine in front, the one she waits for behind and a sky of petals on top. Drag pieces onto the sides, fill a shelf with glowing cubes and collect hero cards. 50 scenes in five volumes, towers, little houses and lanterns, night sides, a cube of the day and a free table, plays offline.')},

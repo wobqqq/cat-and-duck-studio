@@ -86,3 +86,4 @@
 | 🕵️ | [Crossword Cube 3D: Detective](https://wobqqq.github.io/skanvordy-detektiv/en/) |
 | 🌸 | [Anime Jigsaw 3D: Sakura Cube](https://wobqqq.github.io/anime-pazly-3d/en/) |
 | 🎂 | [Word Cakes 3D: Crossword](https://wobqqq.github.io/slova-torty/en/) |
+| 🖍️ | [Anime Color by Number 3D](https://wobqqq.github.io/anime-raskraska-3d/en/) |

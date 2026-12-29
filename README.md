@@ -88,3 +88,4 @@
 | 🎂 | [Word Cakes 3D: Crossword](https://wobqqq.github.io/slova-torty/en/) |
 | 🖍️ | [Anime Color by Number 3D](https://wobqqq.github.io/anime-raskraska-3d/en/) |
 | 🏃‍♀️ | [Prison Escape: Parkour Run](https://wobqqq.github.io/pobeg-iz-tyurmy/en/) |
+| 🪓 | [Wood Chop: Taiga Master](https://wobqqq.github.io/kolka-drov/en/) |

@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('anime-raskraska-3d', 'game', {
+        'ru': ('Аниме Раскраска по Номерам 3D', 'Аниме-раскраска, в которую можно заглянуть: каждый кадр стоит на световом столе объёмной диорамой. Поворачивай сцену, бери маркер с номером и закрашивай области, хитрые прячутся за героями. Последняя область, и кадр оживает: зажигаются огни, ложатся тени. 100 кадров в 10 сериях, каст героев, своя студия с котом Суми, кадр дня и свободная мастерская. Без интернета.'),
+        'en': ('Anime Color by Number 3D', 'An anime coloring game you can look into: every frame stands on a light table as a layered diorama. Turn the scene, pick a numbered marker and fill the areas; the tricky ones hide behind the characters. Fill the last one and the frame comes alive with lights and shading. 100 frames in 10 episodes, a cast of characters, your own studio with Sumi the cat, a daily frame and a free workshop. Plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.animecolor3d.diorama', '#E0563F'),
     ('slova-torty', 'game', {
         'ru': ('Слова из Букв 3D: Торты', 'Кроссворд, который хочется съесть: веди пальцем по шоколадным буквам на блюдце, и слово ложится на 3D-торт прямо в крем. Крути торт, ищи слова на другой стороне и заполняй ярус за ярусом. 300 уровней и 300 разных тортов, 12 берегов молочной реки с новыми правилами, пеликан Батон, «Торт до небес», торт дня и свой торт. Проиграть нельзя, играть можно без интернета.'),
         'en': ('Word Cakes 3D: Crossword', 'A crossword you want to eat: swipe the chocolate letters on the saucer and the word lands on a 3D cake, right in the cream. Spin the cake, find the words on the far side and fill it tier by tier. 300 levels and 300 different cakes, 12 shores of the Milk River with new rules, Baton the pelican, Cake to the Sky, a cake of the day and a cake of your own. You cannot lose, plays offline.')},

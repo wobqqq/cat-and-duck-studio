@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('kolka-drov', 'game', {
+        'ru': ('Колка Дров: Таёжный Мастер', 'Сочная аркада про топор и тайгу: брёвна взлетают, взмах пальца — и две половинки кувыркаются в щепках. Вдоль волокон дерево колется чисто и звонко, поперёк — только мягкое, дуб упирается, а валун лучше обходить. 300 уровней на 12 делянках, 18 пород дерева, «Классика», «Ярмарка» и спокойная «Тихая заимка», Заказ дня, кузница и заимка медведя Потапыча. Без интернета.'),
+        'en': ('Wood Chop: Taiga Master', "A juicy arcade about an axe and the taiga: logs fly up, one swipe and two halves tumble through the chips. Along the grain wood splits clean and loud, across it only soft wood gives in, oak fights back, and boulders are to keep off. 300 levels in 12 clearings, 18 kinds of wood, Classic, the Fair and the calm Quiet Camp, an Order of the Day, a smithy and Potapych the bear's camp. Plays offline.")},
+     'https://www.rustore.ru/catalog/app/com.woodchop.taigamaster', '#B5481A'),
     ('pobeg-iz-tyurmy', 'game', {
         'ru': ('Побег из Тюрьмы: Паркур СССР', 'Энск, 1983 год. Гимнастку цирка Нику Ветрову подставили, и этой ночью она бежит. Прыгай через нары, проскальзывай под решётками, забегай по стенам и уходи по крышам от прожекторов, а за стеной ждут поезда, милиция и вертолёт. 150 уровней в 10 местах, 30 трюков, 12 образов, 150 улик, комиксы, побег дня и погоня без конца. Без оружия и без интернета.'),
         'en': ('Prison Escape: Parkour Run', 'A Soviet town, 1983. Circus acrobat Nika Vetrova was framed, and tonight she runs. Vault bunks, slide under closing gates, run up walls and cross the roofs between searchlights; trains, police and a helicopter wait beyond the wall. 150 levels in 10 places, 30 tricks, 12 outfits, 150 clues, comics, a daily escape and an endless chase. No weapons, plays offline.')},

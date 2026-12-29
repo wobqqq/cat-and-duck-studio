@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('pobeg-iz-tyurmy', 'game', {
+        'ru': ('Побег из Тюрьмы: Паркур СССР', 'Энск, 1983 год. Гимнастку цирка Нику Ветрову подставили, и этой ночью она бежит. Прыгай через нары, проскальзывай под решётками, забегай по стенам и уходи по крышам от прожекторов, а за стеной ждут поезда, милиция и вертолёт. 150 уровней в 10 местах, 30 трюков, 12 образов, 150 улик, комиксы, побег дня и погоня без конца. Без оружия и без интернета.'),
+        'en': ('Prison Escape: Parkour Run', 'A Soviet town, 1983. Circus acrobat Nika Vetrova was framed, and tonight she runs. Vault bunks, slide under closing gates, run up walls and cross the roofs between searchlights; trains, police and a helicopter wait beyond the wall. 150 levels in 10 places, 30 tricks, 12 outfits, 150 clues, comics, a daily escape and an endless chase. No weapons, plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.prisonescape.parkourrun', '#C8242B'),
     ('anime-raskraska-3d', 'game', {
         'ru': ('Аниме Раскраска по Номерам 3D', 'Аниме-раскраска, в которую можно заглянуть: каждый кадр стоит на световом столе объёмной диорамой. Поворачивай сцену, бери маркер с номером и закрашивай области, хитрые прячутся за героями. Последняя область, и кадр оживает: зажигаются огни, ложатся тени. 100 кадров в 10 сериях, каст героев, своя студия с котом Суми, кадр дня и свободная мастерская. Без интернета.'),
         'en': ('Anime Color by Number 3D', 'An anime coloring game you can look into: every frame stands on a light table as a layered diorama. Turn the scene, pick a numbered marker and fill the areas; the tricky ones hide behind the characters. Fill the last one and the frame comes alive with lights and shading. 100 frames in 10 episodes, a cast of characters, your own studio with Sumi the cat, a daily frame and a free workshop. Plays offline.')},

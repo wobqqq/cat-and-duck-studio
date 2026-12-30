@@ -89,3 +89,4 @@
 | 🖍️ | [Anime Color by Number 3D](https://wobqqq.github.io/anime-raskraska-3d/en/) |
 | 🏃‍♀️ | [Prison Escape: Parkour Run](https://wobqqq.github.io/pobeg-iz-tyurmy/en/) |
 | 🪓 | [Wood Chop: Taiga Master](https://wobqqq.github.io/kolka-drov/en/) |
+| 🏡 | [Tiny Homes: Tile Match Design](https://wobqqq.github.io/mini-doma/en/) |

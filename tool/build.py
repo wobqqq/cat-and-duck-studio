@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('mini-doma', 'game', {
+        'ru': ('Мини Дома: Дизайн и Плитки', 'Целый дом в восемнадцати метрах: собирай плитки по три и обставляй фургон, маяк, баржу, трамвай и ещё восемь крошечных домов. Лестница станет шкафом, стол выедет из ступени, кровать спустится с потолка: 72 трансформации раскрываются пальцем. 1000 уровней с хитрыми плитками, три стиля и шесть цветов, у каждого дома свой хозяин и питомец, дождь за окном и вечерний свет. Без интернета.'),
+        'en': ('Tiny Homes: Tile Match Design', 'A whole home in eighteen square metres: match three tiles and furnish a van, a lighthouse, a boat, a tram and eight more tiny homes. Stairs become a wardrobe, a table slides out of a step, the bed comes down from the ceiling: 72 transformations unfold under your finger. 1000 levels with clever tiles, three styles and six colors, an owner and a pet in every home, rain at the window and evening light. Plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.catduck.tinyhousetiles', '#1F5560'),
     ('kolka-drov', 'game', {
         'ru': ('Колка Дров: Таёжный Мастер', 'Сочная аркада про топор и тайгу: брёвна взлетают, взмах пальца — и две половинки кувыркаются в щепках. Вдоль волокон дерево колется чисто и звонко, поперёк — только мягкое, дуб упирается, а валун лучше обходить. 300 уровней на 12 делянках, 18 пород дерева, «Классика», «Ярмарка» и спокойная «Тихая заимка», Заказ дня, кузница и заимка медведя Потапыча. Без интернета.'),
         'en': ('Wood Chop: Taiga Master', "A juicy arcade about an axe and the taiga: logs fly up, one swipe and two halves tumble through the chips. Along the grain wood splits clean and loud, across it only soft wood gives in, oak fights back, and boulders are to keep off. 300 levels in 12 clearings, 18 kinds of wood, Classic, the Fair and the calm Quiet Camp, an Order of the Day, a smithy and Potapych the bear's camp. Plays offline.")},

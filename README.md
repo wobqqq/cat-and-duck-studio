@@ -95,3 +95,4 @@
 | 💆‍♀️ | [Beauty Salon: Spa Makeover](https://wobqqq.github.io/salon-krasoty-spa/en/) |
 | 🦄 | [Baby Unicorn Marshy: Pet Care](https://wobqqq.github.io/edinorozhek-zefirka/en/) |
 | 🧁 | [Vera’s Story: Blast Makeover](https://wobqqq.github.io/istoriya-very/en/) |
+| 🐱 | [My Kitten: Real Cat Life](https://wobqqq.github.io/moj-kotenok/en/) |

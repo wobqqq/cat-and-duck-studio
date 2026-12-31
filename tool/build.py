@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('edinorozhek-zefirka', 'game', {
+        'ru': ('Единорожек Зефирка: Уход', 'На балкон упало яйцо из облака, и появилась Зефирка: крошечный единорог, который чихает блёстками. Искупай её в пене или в тягучей слизи, угости лимоном и посмотри, какую рожицу она состроит, спой колыбельную, наряди и позови друзей на торт. От заботы пустое облако превращается в цветущий остров. 12 занятий, 36 рожиц, 60 нарядов, 48 мягких игрушек, 6 мини-игр и 20 раскрасок. Читать не нужно. Без интернета.'),
+        'en': ('Baby Unicorn Marshy: Pet Care', 'An egg made of cloud landed on the balcony, and out came Marshy, a tiny unicorn who sneezes glitter. Bathe her in foam or stretchy slime, offer a lemon and watch her face, sing a lullaby, dress her up and invite friends for cake. With your care an empty cloud becomes a blooming island. 12 activities, 36 faces, 60 outfits, 48 squishy toys, 6 mini-games and 20 coloring pages. No reading needed. Plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.catduck.babyunicornmarshy', '#E0559A'),
     ('salon-krasoty-spa', 'game', {
         'ru': ('Салон Красоты: Спа Подружки', 'Три подруги получили в наследство маленький салон у моря, и клиентки уже ждут: перед свиданием, перед экзаменом, перед золотой свадьбой. Сними золотую маску одним движением, накрась губы пальцем, подстриги прядь за прядью и сдвинь шторку «до и после». 28 процедур, 20 масок, 120 оттенков, 30 причёсок, 60 узоров для ногтей и 300 нарядов, 60 клиенток со своими историями и показы на набережной. Без интернета.'),
         'en': ('Beauty Salon: Spa Makeover', 'Three friends inherit a small salon by the sea, and clients are already waiting: before a date, an exam, a golden wedding. Peel the golden mask off in one move, paint lips with your finger, cut hair lock by lock and slide the before and after curtain. 28 treatments, 20 masks, 120 shades, 30 hairstyles, 60 nail patterns and 300 outfits, 60 clients with their own stories and fashion shows on the promenade. Plays offline.')},

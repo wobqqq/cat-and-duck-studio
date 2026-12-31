@@ -92,3 +92,4 @@
 | 🏡 | [Tiny Homes: Tile Match Design](https://wobqqq.github.io/mini-doma/en/) |
 | 💇‍♀️ | [Makeover Studio: Style Puzzle](https://wobqqq.github.io/studiya-stilya/en/) |
 | 🧽 | [Clean and Decor: Match 3 Home](https://wobqqq.github.io/uborka-i-dekor/en/) |
+| 💆‍♀️ | [Beauty Salon: Spa Makeover](https://wobqqq.github.io/salon-krasoty-spa/en/) |

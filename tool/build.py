@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('salon-krasoty-spa', 'game', {
+        'ru': ('Салон Красоты: Спа Подружки', 'Три подруги получили в наследство маленький салон у моря, и клиентки уже ждут: перед свиданием, перед экзаменом, перед золотой свадьбой. Сними золотую маску одним движением, накрась губы пальцем, подстриги прядь за прядью и сдвинь шторку «до и после». 28 процедур, 20 масок, 120 оттенков, 30 причёсок, 60 узоров для ногтей и 300 нарядов, 60 клиенток со своими историями и показы на набережной. Без интернета.'),
+        'en': ('Beauty Salon: Spa Makeover', 'Three friends inherit a small salon by the sea, and clients are already waiting: before a date, an exam, a golden wedding. Peel the golden mask off in one move, paint lips with your finger, cut hair lock by lock and slide the before and after curtain. 28 treatments, 20 masks, 120 shades, 30 hairstyles, 60 nail patterns and 300 outfits, 60 clients with their own stories and fashion shows on the promenade. Plays offline.')},
+     'https://www.rustore.ru/catalog/app/com.catduck.beautysalonspa', '#EE3A90'),
     ('studiya-stilya', 'game', {
         'ru': ('Преображение: Студия Стиля', 'Рита идёт на пробы, Гена на свадьбу дочери, а Инна в шестьдесят восемь решила стать диджеем: все они приходят в студию Сони, чтобы увидеть себя по-новому. Взрывай группы фишек, соединяй ножницы, фен и зеркало и выбирай причёску, цвет, макияж, наряд и комнату. 1000 уровней, 20 клиентов и 60 журнальных обложек, своя студия и гардероб, преображение дня. Без интернета.'),
         'en': ('Makeover Studio: Style Puzzle', "Rita has an audition, Gene has his daughter's wedding, and Inna decided to become a DJ at sixty-eight: they all come to Sonya's studio to see themselves anew. Blast groups of pieces, combine scissors, dryer and mirror, and choose the hair, color, makeup, outfit and room. 1000 levels, 20 clients and 60 magazine covers, a studio and a wardrobe of your own, a daily makeover. Plays offline.")},

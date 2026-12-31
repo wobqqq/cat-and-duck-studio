@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('studiya-stilya', 'game', {
+        'ru': ('Преображение: Студия Стиля', 'Рита идёт на пробы, Гена на свадьбу дочери, а Инна в шестьдесят восемь решила стать диджеем: все они приходят в студию Сони, чтобы увидеть себя по-новому. Взрывай группы фишек, соединяй ножницы, фен и зеркало и выбирай причёску, цвет, макияж, наряд и комнату. 1000 уровней, 20 клиентов и 60 журнальных обложек, своя студия и гардероб, преображение дня. Без интернета.'),
+        'en': ('Makeover Studio: Style Puzzle', "Rita has an audition, Gene has his daughter's wedding, and Inna decided to become a DJ at sixty-eight: they all come to Sonya's studio to see themselves anew. Blast groups of pieces, combine scissors, dryer and mirror, and choose the hair, color, makeup, outfit and room. 1000 levels, 20 clients and 60 magazine covers, a studio and a wardrobe of your own, a daily makeover. Plays offline.")},
+     'https://www.rustore.ru/catalog/app/com.catduck.makeoverstudio', '#D01C68'),
     ('uborka-i-dekor', 'game', {
         'ru': ('Уборка и Декор: Три в Ряд', 'Зелёная раковина, чёрный матрас и ковёр, про который забыли, какого он цвета. Проведи струёй, и под грязью загорится узор. Доведи до скрипа, собери три в ряд на поле, которое тоже отмывается, и обставь комнату на свой вкус. 190 сцен уборки, 14 инструментов, 1200 уровней, 24 комнаты от кухни до маяка, находки с историями и новый вызов каждый день. Без интернета.'),
         'en': ('Clean and Decor: Match 3 Home', 'A green sink, a black mattress and a rug nobody remembers the color of. One stroke of the washer and a pattern lights up under the dirt. Clean until it squeaks, match three on a board that gets washed too and furnish the room to your taste. 190 cleaning scenes, 14 tools, 1200 levels, 24 rooms from a kitchen to a lighthouse, finds with stories and a new call every day. Plays offline.')},

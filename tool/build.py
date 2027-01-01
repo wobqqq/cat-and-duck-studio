@@ -400,6 +400,8 @@ APPGALLERY = {
     'ostrova-3d': 'https://appgallery.huawei.com/app/C120370537',
     'podarochnyj-kub': 'https://appgallery.huawei.com/app/C120360367',
     'ezhik-v-listyah': 'https://appgallery.huawei.com/app/C120407223',
+    'krossvordy-elektrichka': 'https://appgallery.huawei.com/app/C120410991',
+    'pinyaty-3d': 'https://appgallery.huawei.com/app/C120411329',
     'raspisnoj-kub': 'https://appgallery.huawei.com/app/C120411097',
     'slova-savanna': 'https://appgallery.huawei.com/app/C120377037',
     'kosmicheskij-musor': 'https://appgallery.huawei.com/app/C120347949',

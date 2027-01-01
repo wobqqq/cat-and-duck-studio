@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('vkusnyj-kruiz', 'game', {
+        'ru': ('Вкусный Круиз: Игра Ресторан', 'Старый лайнер «Ложка» идёт вокруг света, и в каждом порту на борт поднимаются новая кухня и очередь голодных гостей. Жарь котлеты, вовремя поворачивай пиццу, встряхивай вок, скручивай роллы и подавай в ритм, чтобы комбо звенело, а колокол готовил всё мгновенно. 480 смен, 12 кухонь, 130 блюд, 14 характеров гостей, одна очень наглая чайка, улучшения, наряды Лолы и книга рецептов, которые можно приготовить дома. Без интернета.'),
+        'en': ('Tasty Cruise: Restaurant Game', "The old liner Spoon sails round the world, and every port brings aboard a new kitchen and a line of hungry guests. Grill patties, turn the pizza in time, toss the wok, roll sushi and serve in rhythm until the combos ring and the bell cooks everything at once. 480 shifts, 12 kitchens, 130 dishes, 14 guest personalities, one very bold seagull, upgrades, Lola's outfits and a book of recipes to cook at home. Plays offline.")},
+     'https://www.rustore.ru/catalog/app/com.catduck.tastycruise', '#1E5F8C'),
     ('zvezda-ekrana', 'game', {
         'ru': ('Звезда Экрана: История Славы', 'Автобус высадил тебя в Аврора-Бей с ролью «третья прохожая» в кармане. Проходи пробы, играй сцены пальцем от улыбки к слезам, спасай платье за минуту до выхода, отвечай журналистам и решай, кому доверять. Из твоих сцен складываются фильмы с трейлерами, а из поступков — слава. 96 сцен с выборами, 48 фильмов, 400 вещей, 24 причёски, макияж руками, красная дорожка, свой бренд и четыре дома. Без интернета.'),
         'en': ('Movie Star Story: Rise to Fame', "The bus drops you in Aurora Bay with the part of 'third passer-by' in your pocket. Go to auditions, act with your finger from a smile to tears, save a dress a minute before the entrance, answer reporters and decide whom to trust. Your scenes become movies with trailers, and your choices become fame. 96 scenes with choices, 48 movies, 400 outfits, 24 hairstyles, hands-on makeup, the red carpet, a brand of your own and four homes. Plays offline.")},

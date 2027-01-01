@@ -399,6 +399,10 @@ GAMES = [
 APPGALLERY = {
     'ostrova-3d': 'https://appgallery.huawei.com/app/C120370537',
     'podarochnyj-kub': 'https://appgallery.huawei.com/app/C120360367',
+    'ezhik-v-listyah': 'https://appgallery.huawei.com/app/C120407223',
+    'raspisnoj-kub': 'https://appgallery.huawei.com/app/C120411097',
+    'slova-savanna': 'https://appgallery.huawei.com/app/C120377037',
+    'kosmicheskij-musor': 'https://appgallery.huawei.com/app/C120347949',
     'snezhki-ldinki': 'https://appgallery.huawei.com/app/C120348211',
     'kurer-rush': 'https://appgallery.huawei.com/app/C120050699',
     'pikselnye-valkirii': 'https://appgallery.huawei.com/app/C120051401',

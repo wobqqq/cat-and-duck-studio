@@ -97,3 +97,4 @@
 | 🧁 | [Vera’s Story: Blast Makeover](https://wobqqq.github.io/istoriya-very/en/) |
 | 🐱 | [My Kitten: Real Cat Life](https://wobqqq.github.io/moj-kotenok/en/) |
 | 🐈 | [Talking Cat Bianca: City Style](https://wobqqq.github.io/govoryashchaya-koshka/en/) |
+| 👠 | [Fashion Duel: Dress Up Queen](https://wobqqq.github.io/modnyj-poedinok/en/) |

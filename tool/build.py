@@ -397,6 +397,7 @@ GAMES = [
 # The real AppGallery pages of the games published there (each game's APPGALLERY_URL in tool/game.env);
 # the rest fall back to the package link until they are published.
 APPGALLERY = {
+    'planeta-fonarej': 'https://appgallery.huawei.com/app/C120392361',
     'ostrova-3d': 'https://appgallery.huawei.com/app/C120370537',
     'podarochnyj-kub': 'https://appgallery.huawei.com/app/C120360367',
     'ezhik-v-listyah': 'https://appgallery.huawei.com/app/C120407223',

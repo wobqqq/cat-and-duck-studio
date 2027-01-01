@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('modnyj-poedinok', 'game', {
+        'ru': ('Модный Поединок: Одевалка', 'Тема объявлена, на часах две спокойные минуты, а соперница уже выбирает туфли. Собери образ под тему и бюджет, сделай макияж и причёску, выйди на подиум и смотри, как голосует зал. После показа видно, за что дали каждый балл. 160 поединков в четырёх столицах моды, 500 вещей, 60 причёсок, 24 соперницы с характером, невеста, обложка, судья и своё ателье. Без интернета.'),
+        'en': ('Fashion Duel: Dress Up Queen', "The theme is set, two calm minutes are on the clock, and your rival is already picking shoes. Build a look for the theme and the budget, do makeup and hair, step on the runway and watch the crowd vote. Then see where every point came from. 160 duels in four fashion capitals, 500 items, 60 hairstyles, 24 rivals with a temper, a bride, a magazine cover, a judge and an atelier of your own. Plays offline.")},
+     'https://www.rustore.ru/catalog/app/com.catduck.fashionduel', '#E0287F'),
     ('edinorozhek-zefirka', 'game', {
         'ru': ('Единорожек Зефирка: Уход', 'На балкон упало яйцо из облака, и появилась Зефирка: крошечный единорог, который чихает блёстками. Искупай её в пене или в тягучей слизи, угости лимоном и посмотри, какую рожицу она состроит, спой колыбельную, наряди и позови друзей на торт. От заботы пустое облако превращается в цветущий остров. 12 занятий, 36 рожиц, 60 нарядов, 48 мягких игрушек, 6 мини-игр и 20 раскрасок. Читать не нужно. Без интернета.'),
         'en': ('Baby Unicorn Marshy: Pet Care', 'An egg made of cloud landed on the balcony, and out came Marshy, a tiny unicorn who sneezes glitter. Bathe her in foam or stretchy slime, offer a lemon and watch her face, sing a lullaby, dress her up and invite friends for cake. With your care an empty cloud becomes a blooming island. 12 activities, 36 faces, 60 outfits, 48 squishy toys, 6 mini-games and 20 coloring pages. No reading needed. Plays offline.')},

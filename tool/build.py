@@ -32,6 +32,10 @@ LOGO = '''<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Cat &am
 </svg>'''
 
 GAMES = [
+    ('zvezda-ekrana', 'game', {
+        'ru': ('Звезда Экрана: История Славы', 'Автобус высадил тебя в Аврора-Бей с ролью «третья прохожая» в кармане. Проходи пробы, играй сцены пальцем от улыбки к слезам, спасай платье за минуту до выхода, отвечай журналистам и решай, кому доверять. Из твоих сцен складываются фильмы с трейлерами, а из поступков — слава. 96 сцен с выборами, 48 фильмов, 400 вещей, 24 причёски, макияж руками, красная дорожка, свой бренд и четыре дома. Без интернета.'),
+        'en': ('Movie Star Story: Rise to Fame', "The bus drops you in Aurora Bay with the part of 'third passer-by' in your pocket. Go to auditions, act with your finger from a smile to tears, save a dress a minute before the entrance, answer reporters and decide whom to trust. Your scenes become movies with trailers, and your choices become fame. 96 scenes with choices, 48 movies, 400 outfits, 24 hairstyles, hands-on makeup, the red carpet, a brand of your own and four homes. Plays offline.")},
+     'https://www.rustore.ru/catalog/app/com.catduck.moviestarstory', '#F0388F'),
     ('modnyj-poedinok', 'game', {
         'ru': ('Модный Поединок: Одевалка', 'Тема объявлена, на часах две спокойные минуты, а соперница уже выбирает туфли. Собери образ под тему и бюджет, сделай макияж и причёску, выйди на подиум и смотри, как голосует зал. После показа видно, за что дали каждый балл. 160 поединков в четырёх столицах моды, 500 вещей, 60 причёсок, 24 соперницы с характером, невеста, обложка, судья и своё ателье. Без интернета.'),
         'en': ('Fashion Duel: Dress Up Queen', "The theme is set, two calm minutes are on the clock, and your rival is already picking shoes. Build a look for the theme and the budget, do makeup and hair, step on the runway and watch the crowd vote. Then see where every point came from. 160 duels in four fashion capitals, 500 items, 60 hairstyles, 24 rivals with a temper, a bride, a magazine cover, a judge and an atelier of your own. Plays offline.")},
